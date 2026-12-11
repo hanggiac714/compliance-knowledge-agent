@@ -7,6 +7,7 @@
 ```bash
 python scripts/validate_dataset.py
 python scripts/qa_demo.py
+python -m pip install -r requirements-dev.txt
 python -m pytest -q
 python -m streamlit run app.py
 ```
