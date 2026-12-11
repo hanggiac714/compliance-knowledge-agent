@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1840" viewBox="0 0 2400 1840">
+<rect width="100%" height="100%" fill="#f4f7fc"/>
+<rect x="30" y="25" width="2340" height="125" rx="12" fill="#4e75b8" stroke="#36578c" stroke-width="2"/>
+<text x="1200" y="76" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="45" fill="#ffffff">规知图谱 · 企业合规知识图谱与制度问答 Agent</text>
+<text x="1200" y="123" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#ffffff">系统架构图｜文件接入 → 知识治理 → 正式快照 → 图谱投影 → 受控制度问答</text>
+<rect x="40" y="190" width="420" height="1060" rx="12" fill="#eee7fa" stroke="#b5c1d0" stroke-width="2"/>
+<text x="250.0" y="230" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#20344b">① 数据与原文</text>
+<rect x="500" y="190" width="570" height="1060" rx="12" fill="#fff2d5" stroke="#b5c1d0" stroke-width="2"/>
+<text x="785.0" y="230" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#20344b">② 图谱构建与知识发布</text>
+<rect x="1110" y="190" width="700" height="1060" rx="12" fill="#fce5e5" stroke="#b5c1d0" stroke-width="2"/>
+<text x="1460.0" y="230" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#20344b">③ 问答 Agent 工作流</text>
+<rect x="1850" y="190" width="510" height="1060" rx="12" fill="#e1f2e8" stroke="#b5c1d0" stroke-width="2"/>
+<text x="2105.0" y="230" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#20344b">④ 前后端与用户</text>
+<rect x="70" y="290" width="360" height="110" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="250.0" y="326.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">企业制度文件</text>
+<text x="250.0" y="364.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">TXT / MD / PDF / DOCX</text>
+<rect x="70" y="460" width="360" height="130" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="250.0" y="487.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">原始文件归档</text>
+<text x="250.0" y="525.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">文件 SHA-256</text>
+<text x="250.0" y="563.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">页 / 段 / 表格位置</text>
+<rect x="70" y="650" width="360" height="130" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="250.0" y="677.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">解析与规范化</text>
+<text x="250.0" y="715.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">规范化 Markdown</text>
+<text x="250.0" y="753.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">原文位置映射</text>
+<rect x="70" y="840" width="360" height="130" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="250.0" y="867.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">持久文件任务</text>
+<text x="250.0" y="905.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">领取 · 租约 · 心跳</text>
+<text x="250.0" y="943.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">重试 · 取消 · 恢复</text>
+<rect x="70" y="1030" width="360" height="145" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="250.0" y="1064.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">来源可追溯</text>
+<text x="250.0" y="1102.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">原始文件 + 规范化文件</text>
+<text x="250.0" y="1140.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">原文定位与摘要核对</text>
+<polyline points="250,400 250,460" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="250,460 244.24689353674955,449.4690092573155 255.75310646325045,449.4690092573155" fill="#52657d"/>
+<polyline points="250,590 250,650" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="250,650 244.24689353674955,639.4690092573155 255.75310646325045,639.4690092573155" fill="#52657d"/>
+<polyline points="250,780 250,840" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="250,840 244.24689353674955,829.4690092573155 255.75310646325045,829.4690092573155" fill="#52657d"/>
+<polyline points="250,970 250,1030" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="250,1030 244.24689353674955,1019.4690092573155 255.75310646325045,1019.4690092573155" fill="#52657d"/>
+<rect x="530" y="290" width="510" height="135" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="785.0" y="320.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">模型抽取候选实体与关系</text>
+<text x="785.0" y="357.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">条款 / 岗位 / 材料 / 金额 / 例外</text>
+<text x="785.0" y="394.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">结构化契约与原文引用校验</text>
+<rect x="530" y="465" width="510" height="135" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="785.0" y="495.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">内容人工审核</text>
+<text x="785.0" y="532.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">核对原文、审批顺序及适用范围</text>
+<text x="785.0" y="569.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">修改理由与审核留痕</text>
+<rect x="530" y="640" width="510" height="135" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="785.0" y="670.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">生成发布审核包</text>
+<text x="785.0" y="707.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">依赖影响与结构化冲突候选</text>
+<text x="785.0" y="744.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">绑定已批准内容及目录快照</text>
+<rect x="530" y="815" width="510" height="135" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="785.0" y="845.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">两名不同管理员独立确认</text>
+<text x="785.0" y="882.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">原内容审核者不得参与确认</text>
+<text x="785.0" y="919.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">发布前复核摘要、快照和租约</text>
+<rect x="530" y="990" width="510" height="135" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="785.0" y="1020.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">PostgreSQL 原子提交</text>
+<text x="785.0" y="1057.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">正式知识快照 + 发布回执</text>
+<text x="785.0" y="1094.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">版本指针 + 投影 outbox</text>
+<polyline points="785,425 785,465" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="785,465 779.2468935367496,454.4690092573155 790.7531064632504,454.4690092573155" fill="#52657d"/>
+<polyline points="785,600 785,640" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="785,640 779.2468935367496,629.4690092573155 790.7531064632504,629.4690092573155" fill="#52657d"/>
+<polyline points="785,775 785,815" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="785,815 779.2468935367496,804.4690092573155 790.7531064632504,804.4690092573155" fill="#52657d"/>
+<polyline points="785,950 785,990" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="785,990 779.2468935367496,979.4690092573155 790.7531064632504,979.4690092573155" fill="#52657d"/>
+<text x="785" y="1195" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#20344b">正式发布与图谱同步分别记录状态</text>
+<polyline points="430,905 480,905 480,355 530,355" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="530,355 519.4690092573155,360.75310646325045 519.4690092573155,349.24689353674955" fill="#52657d"/>
+<rect x="1240" y="285" width="440" height="75" rx="12" fill="#eee7fa" stroke="#52657d" stroke-width="2"/>
+<text x="1460.0" y="322.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">START → route</text>
+<rect x="1190" y="405" width="540" height="115" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="1460.0" y="425.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">query：业务事项识别与受限规划</text>
+<text x="1460.0" y="462.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">模型规划 / 规则与语义匹配</text>
+<text x="1460.0" y="499.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">仅选择允许的事项和操作</text>
+<rect x="1190" y="565" width="540" height="115" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="1460.0" y="585.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">服务端只读图谱工具</text>
+<text x="1460.0" y="622.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">审批 / 材料 / 风险 / 例外 / 前置</text>
+<text x="1460.0" y="659.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">固定 Cypher 模板 + 参数绑定</text>
+<rect x="1190" y="725" width="540" height="115" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="1460.0" y="745.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">版本、权限及业务条件校验</text>
+<text x="1460.0" y="782.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">日期 / 金额 / 部门 / 业务岗位</text>
+<text x="1460.0" y="819.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">快照修订号与摘要一致性</text>
+<rect x="1190" y="885" width="540" height="105" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="1460.0" y="919.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">verify：复核条款、原文与版本</text>
+<text x="1460.0" y="956.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">证据必须完整且仍属当前可见知识</text>
+<rect x="1140" y="1040" width="200" height="90" rx="12" fill="#fff2d5" stroke="#52657d" stroke-width="2"/>
+<text x="1240.0" y="1067.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#20344b">clarify</text>
+<text x="1240.0" y="1103.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#20344b">补充条件</text>
+<rect x="1360" y="1040" width="200" height="90" rx="12" fill="#e1f2e8" stroke="#52657d" stroke-width="2"/>
+<text x="1460.0" y="1067.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#20344b">finish</text>
+<text x="1460.0" y="1103.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#20344b">有据回答</text>
+<rect x="1580" y="1040" width="200" height="90" rx="12" fill="#fff2d5" stroke="#52657d" stroke-width="2"/>
+<text x="1680.0" y="1068.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#20344b">handoff</text>
+<text x="1680.0" y="1102.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#20344b">无法回答 / 转人工</text>
+<polyline points="1460,360 1460,405" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1460,405 1454.2468935367497,394.4690092573155 1465.7531064632503,394.4690092573155" fill="#52657d"/>
+<polyline points="1460,520 1460,565" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1460,565 1454.2468935367497,554.4690092573155 1465.7531064632503,554.4690092573155" fill="#52657d"/>
+<polyline points="1460,680 1460,725" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1460,725 1454.2468935367497,714.4690092573155 1465.7531064632503,714.4690092573155" fill="#52657d"/>
+<polyline points="1460,840 1460,885" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1460,885 1454.2468935367497,874.4690092573155 1465.7531064632503,874.4690092573155" fill="#52657d"/>
+<polyline points="1460,990 1460,1040" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1460,1040 1454.2468935367497,1029.4690092573155 1465.7531064632503,1029.4690092573155" fill="#52657d"/>
+<text x="1515" y="1015" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#52657d">通过</text>
+<polyline points="1190,460 1160,460 1160,1010 1240,1010 1240,1040" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1240,1040 1234.2468935367497,1029.4690092573155 1245.7531064632503,1029.4690092573155" fill="#52657d"/>
+<polyline points="1730,940 1790,940 1790,1010 1680,1010 1680,1040" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1680,1040 1674.2468935367497,1029.4690092573155 1685.7531064632503,1029.4690092573155" fill="#52657d"/>
+<text x="1460" y="1195" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="22" fill="#20344b">连接异常有限重试；信息不足先澄清，证据失败转人工</text>
+<rect x="1890" y="290" width="430" height="100" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="2105.0" y="321.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">员工 / 合规人员 / 管理员</text>
+<text x="2105.0" y="358.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">按服务端身份控制访问</text>
+<rect x="1890" y="460" width="430" height="115" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="2105.0" y="480.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">Streamlit 工作台</text>
+<text x="2105.0" y="517.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">制度问答 · 文件任务</text>
+<text x="2105.0" y="554.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">审核发布 · 图谱同步</text>
+<rect x="1890" y="645" width="430" height="115" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="2105.0" y="665.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">FastAPI 服务</text>
+<text x="2105.0" y="702.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">身份认证 · 输入契约</text>
+<text x="2105.0" y="739.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">问答 / 治理 / 管理接口</text>
+<rect x="1890" y="830" width="430" height="130" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="2105.0" y="858.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">呈现问答结果</text>
+<text x="2105.0" y="895.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">答案 + 条款 + 来源定位</text>
+<text x="2105.0" y="932.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">澄清提示 / 人工接管标记</text>
+<rect x="1890" y="1030" width="430" height="145" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="2105.0" y="1065.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">运行与观测</text>
+<text x="2105.0" y="1102.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">追踪 ID · 执行预算</text>
+<text x="2105.0" y="1139.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">超时 · 有限重试 · 熔断</text>
+<polyline points="2105,390 2105,460" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="2105,460 2099.2468935367497,449.4690092573155 2110.7531064632503,449.4690092573155" fill="#52657d"/>
+<polyline points="2105,575 2105,645" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="2105,645 2099.2468935367497,634.4690092573155 2110.7531064632503,634.4690092573155" fill="#52657d"/>
+<polyline points="1890,700 1830,700 1830,265 1460,265 1460,285" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1460,285 1454.2468935367497,274.4690092573155 1465.7531064632503,274.4690092573155" fill="#52657d"/>
+<polyline points="1240,1130 1240,1155" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1240,1155 1234.2468935367497,1144.4690092573155 1245.7531064632503,1144.4690092573155" fill="#52657d"/>
+<polyline points="1460,1130 1460,1155" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1460,1155 1454.2468935367497,1144.4690092573155 1465.7531064632503,1144.4690092573155" fill="#52657d"/>
+<polyline points="1680,1130 1680,1155" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1680,1155 1674.2468935367497,1144.4690092573155 1685.7531064632503,1144.4690092573155" fill="#52657d"/>
+<polyline points="1240,1155 1835,1155 1835,895 1890,895" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1890,895 1879.4690092573155,900.7531064632504 1879.4690092573155,889.2468935367496" fill="#52657d"/>
+<rect x="40" y="1300" width="2320" height="350" rx="12" fill="#e7eff9" stroke="#b5c1d0" stroke-width="2"/>
+<text x="1200" y="1338" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#20344b">正式知识与 Neo4j 投影：数据流及控制节点</text>
+<rect x="70" y="1385" width="420" height="150" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="280.0" y="1423.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">PostgreSQL 正式事实</text>
+<text x="280.0" y="1460.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">不可变知识快照 / 发布回执</text>
+<text x="280.0" y="1497.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">单调版本指针 / outbox</text>
+<rect x="570" y="1385" width="360" height="150" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="750.0" y="1424.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#20344b">projection-worker</text>
+<text x="750.0" y="1460.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#20344b">领取任务 / 心跳 / 重试</text>
+<text x="750.0" y="1496.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#20344b">事务投影 / 幂等恢复</text>
+<rect x="1010" y="1385" width="550" height="150" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="1285.0" y="1423.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">Neo4j 可重建业务图谱</text>
+<text x="1285.0" y="1460.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">Policy → PolicyVersion → Clause</text>
+<text x="1285.0" y="1497.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">条款连接来源、岗位、材料与适用范围</text>
+<rect x="1640" y="1385" width="680" height="150" rx="12" fill="#ffffff" stroke="#52657d" stroke-width="2"/>
+<text x="1980.0" y="1425.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="22" fill="#20344b">Neo4j 发布 / 投影控制节点</text>
+<text x="1980.0" y="1460.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="22" fill="#20344b">ComplianceWriteLock · ComplianceProjection</text>
+<text x="1980.0" y="1495.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="22" fill="#20344b">CompliancePublication · CompliancePublicationRevocation</text>
+<polyline points="785,1125 785,1270 280,1270 280,1385" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="280,1385 274.24689353674955,1374.4690092573155 285.75310646325045,1374.4690092573155" fill="#52657d"/>
+<polyline points="490,1460 570,1460" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="570,1460 559.4690092573155,1465.7531064632503 559.4690092573155,1454.2468935367497" fill="#52657d"/>
+<polyline points="930,1460 1010,1460" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1010,1460 999.4690092573155,1465.7531064632503 999.4690092573155,1454.2468935367497" fill="#52657d"/>
+<polyline points="1285,1385 1285,1280 1818,1280 1818,620 1730,620" fill="none" stroke="#52657d" stroke-width="3"/>
+<polygon points="1730,620 1740.5309907426845,614.2468935367496 1740.5309907426845,625.7531064632504" fill="#52657d"/>
+<text x="1530" y="1270" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#52657d">受控只读查询</text>
+<text x="1200" y="1595" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">控制节点不与业务节点建立关系边；通过发布 ID、修订号和摘要参与程序校验</text>
+<text x="55" y="1700" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#20344b">实现口径：当前 managed 模式；正式事实在 PostgreSQL，Neo4j 为可恢复投影。</text>
+<text x="55" y="1748" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#20344b">LangGraph 实际节点：route / query / verify / clarify / handoff / finish；图中 query 内部步骤为逻辑展开。</text>
+<text x="55" y="1795" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#20344b">历史图谱发布回执保留可读；当前正式发布回执以关系库为准。依据项目代码及知识一致性设计整理。</text>
+</svg>

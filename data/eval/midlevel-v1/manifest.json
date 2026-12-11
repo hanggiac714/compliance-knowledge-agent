@@ -1,0 +1,17 @@
+{
+  "version": "midlevel-v1",
+  "label_origin": "developer-authored synthetic labels from raw policies; not independent human gold",
+  "frozen_before_first_run": true,
+  "holdout_policy": "Do not evaluate until feature freeze; never tune using holdout failures.",
+  "unit": "question; paraphrases and numeric boundary cases are correlated, not independent users",
+  "files": {
+    "dev.jsonl": {
+      "count": 60,
+      "sha256": "cb433c34de9be9b4a8f1387d477f53dc9c2ecf453ac8cddd4fa0e74456f7c849"
+    },
+    "holdout.jsonl": {
+      "count": 24,
+      "sha256": "99d3cc84093ed5112d778542427633df7fc0341db8f0ba3f1db1be31d1108b36"
+    }
+  }
+}

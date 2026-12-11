@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "note": "Copy into ignored runtime/model-prices.local.json and enter verified contract prices. Empty means unknown, not free. Entries require config_id, effective_from YYYY-MM-DD, currency CNY/USD, input_per_million, output_per_million.",
+  "prices": []
+}

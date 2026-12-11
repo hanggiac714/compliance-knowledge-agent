@@ -1,0 +1,33 @@
+services:
+  api:
+    environment:
+      COMPLIANCE_KNOWLEDGE_MODE: managed
+  ui:
+    environment:
+      COMPLIANCE_KNOWLEDGE_MODE: managed
+  worker:
+    environment:
+      COMPLIANCE_KNOWLEDGE_MODE: managed
+  projection-worker:
+    extends:
+      file: compose.clean.yml
+      service: api
+    image: compliance-agent:career-plan2-v1
+    ports: !reset []
+    depends_on: !override
+      graph:
+        condition: service_healthy
+      state-db:
+        condition: service_healthy
+    environment:
+      COMPLIANCE_RELATIONAL_BACKEND: postgres
+      COMPLIANCE_OBSERVABILITY: 'on'
+      COMPLIANCE_PG_HOST: state-db
+      COMPLIANCE_PG_DATABASE: compliance
+      COMPLIANCE_PG_USER: compliance
+      COMPLIANCE_PG_PASSWORD_FILE: /run/secrets/compliance-pg-password
+      COMPLIANCE_KNOWLEDGE_MODE: managed
+    secrets: [compliance-pg-password]
+    command: [python, scripts/knowledge_worker.py]
+    healthcheck:
+      disable: true

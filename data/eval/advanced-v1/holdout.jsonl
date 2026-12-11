@@ -1,0 +1,8 @@
+{"id": "hold-branch", "kind": "impact", "seed": "ADV-CHAIN-2", "max_depth": 8, "expected": ["ADV-CHAIN-3", "ADV-CHAIN-4", "ADV-CHAIN-5", "ADV-CHAIN-6", "ADV-BRANCH"], "complete": true}
+{"id": "hold-cycle-reverse", "kind": "impact", "seed": "ADV-CYCLE-B", "max_depth": 8, "expected": ["ADV-CYCLE-A"], "complete": true}
+{"id": "hold-result-cap", "kind": "impact", "seed": "ADV-CHAIN-0", "max_depth": 8, "max_results": 1, "expected": ["ADV-CHAIN-1"], "complete": false}
+{"id": "hold-secret-compliance", "kind": "impact", "seed": "ADV-SECRET", "role": "compliance", "max_depth": 8, "expected": ["ADV-SECRET-CHILD"], "complete": true}
+{"id": "hold-hidden-edge", "kind": "impact", "seed": "ADV-SECRET-CHILD", "role": "employee", "max_depth": 8, "expected": [], "complete": true}
+{"id": "hold-new-version", "kind": "visible", "as_of": "2026-07-01", "present": ["ADV-VERSION-NEW"], "absent": ["ADV-VERSION-OLD"]}
+{"id": "hold-old-history", "kind": "visible", "as_of": "2025-12-31", "present": [], "absent": ["ADV-CHAIN-0", "ADV-CHAIN-1", "ADV-CHAIN-2", "ADV-CHAIN-3", "ADV-CHAIN-4", "ADV-CHAIN-5", "ADV-CHAIN-6", "ADV-BRANCH", "ADV-CYCLE-A", "ADV-CYCLE-B", "ADV-SECRET", "ADV-SECRET-CHILD", "ADV-CONFLICT-A", "ADV-CONFLICT-B", "ADV-COMPLEMENT-A", "ADV-COMPLEMENT-B", "ADV-AMOUNT-A", "ADV-AMOUNT-B", "ADV-SCOPE-A", "ADV-SCOPE-B", "ADV-VERSION-OLD", "ADV-VERSION-NEW"]}
+{"id": "hold-pair-budget", "kind": "conflict_limited", "max_pairs": 1}

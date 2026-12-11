@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "CAREER-001",
+    "source_uri": "data/eval/career-v1/documents/CAREER-001.md",
+    "matter": "设备采购事项01",
+    "text": "【合成资料，非真实企业制度】设备采购事项01仅适用于研发部的经办专员；金额超过1000元时，先由研发部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须研发部负责人审批。关联前置条款为CLAUSE-PRE-001。",
+    "expected": {
+      "approval_roles": [
+        "研发部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "1000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-001"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-002",
+    "source_uri": "data/eval/career-v1/documents/CAREER-002.txt",
+    "matter": "培训报名事项02",
+    "text": "【合成资料，非真实企业制度】培训报名事项02仅适用于财务部的经办专员；金额不低于2000元时，先由财务部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须财务部负责人审批。关联前置条款为CLAUSE-PRE-002。",
+    "expected": {
+      "approval_roles": [
+        "财务部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "2000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-002"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-003",
+    "source_uri": "data/eval/career-v1/documents/CAREER-003.docx",
+    "matter": "差旅申请事项03",
+    "text": "【合成资料，非真实企业制度】差旅申请事项03仅适用于行政部的经办专员；金额超过3000元时，先由行政部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须行政部负责人审批。关联前置条款为CLAUSE-PRE-003。",
+    "expected": {
+      "approval_roles": [
+        "行政部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "3000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须行政部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-003"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-004",
+    "source_uri": "data/eval/career-v1/documents/CAREER-004.pdf",
+    "matter": "场地租用事项04",
+    "text": "【合成资料，非真实企业制度】场地租用事项04仅适用于采购部的经办专员；金额不低于4000元时，先由采购部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须采购部负责人审批。关联前置条款为CLAUSE-PRE-004。",
+    "expected": {
+      "approval_roles": [
+        "采购部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "4000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-004"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-005",
+    "source_uri": "data/eval/career-v1/documents/CAREER-005.md",
+    "matter": "资料借阅事项05",
+    "text": "【合成资料，非真实企业制度】资料借阅事项05仅适用于运营部的经办专员；金额超过5000元时，先由运营部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须运营部负责人审批。关联前置条款为CLAUSE-PRE-005。",
+    "expected": {
+      "approval_roles": [
+        "运营部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "5000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-005"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-006",
+    "source_uri": "data/eval/career-v1/documents/CAREER-006.txt",
+    "matter": "样机领用事项06",
+    "text": "【合成资料，非真实企业制度】样机领用事项06仅适用于研发部的经办专员；金额不低于6000元时，先由研发部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须研发部负责人审批。关联前置条款为CLAUSE-PRE-006。",
+    "expected": {
+      "approval_roles": [
+        "研发部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "6000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-006"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-007",
+    "source_uri": "data/eval/career-v1/documents/CAREER-007.docx",
+    "matter": "设备采购事项07",
+    "text": "【合成资料，非真实企业制度】设备采购事项07仅适用于财务部的经办专员；金额超过7000元时，先由财务部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须财务部负责人审批。关联前置条款为CLAUSE-PRE-007。",
+    "expected": {
+      "approval_roles": [
+        "财务部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "7000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-007"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-008",
+    "source_uri": "data/eval/career-v1/documents/CAREER-008.pdf",
+    "matter": "培训报名事项08",
+    "text": "【合成资料，非真实企业制度】培训报名事项08仅适用于行政部的经办专员；金额不低于8000元时，先由行政部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须行政部负责人审批。关联前置条款为CLAUSE-PRE-008。",
+    "expected": {
+      "approval_roles": [
+        "行政部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "8000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须行政部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-008"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-009",
+    "source_uri": "data/eval/career-v1/documents/CAREER-009.md",
+    "matter": "差旅申请事项09",
+    "text": "【合成资料，非真实企业制度】差旅申请事项09仅适用于采购部的经办专员；金额超过9000元时，先由采购部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须采购部负责人审批。关联前置条款为CLAUSE-PRE-009。",
+    "expected": {
+      "approval_roles": [
+        "采购部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "9000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-009"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-010",
+    "source_uri": "data/eval/career-v1/documents/CAREER-010.txt",
+    "matter": "场地租用事项10",
+    "text": "【合成资料，非真实企业制度】场地租用事项10仅适用于运营部的经办专员；金额不低于10000元时，先由运营部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须运营部负责人审批。关联前置条款为CLAUSE-PRE-010。",
+    "expected": {
+      "approval_roles": [
+        "运营部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "10000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-010"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-011",
+    "source_uri": "data/eval/career-v1/documents/CAREER-011.docx",
+    "matter": "资料借阅事项11",
+    "text": "【合成资料，非真实企业制度】资料借阅事项11仅适用于研发部的经办专员；金额超过11000元时，先由研发部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须研发部负责人审批。关联前置条款为CLAUSE-PRE-011。",
+    "expected": {
+      "approval_roles": [
+        "研发部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "11000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-011"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-012",
+    "source_uri": "data/eval/career-v1/documents/CAREER-012.pdf",
+    "matter": "样机领用事项12",
+    "text": "【合成资料，非真实企业制度】样机领用事项12仅适用于财务部的经办专员；金额不低于12000元时，先由财务部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须财务部负责人审批。关联前置条款为CLAUSE-PRE-012。",
+    "expected": {
+      "approval_roles": [
+        "财务部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "12000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-012"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-013",
+    "source_uri": "data/eval/career-v1/documents/CAREER-013.md",
+    "matter": "设备采购事项13",
+    "text": "【合成资料，非真实企业制度】设备采购事项13仅适用于行政部的经办专员；金额超过13000元时，先由行政部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须行政部负责人审批。关联前置条款为CLAUSE-PRE-013。",
+    "expected": {
+      "approval_roles": [
+        "行政部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "13000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须行政部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-013"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-014",
+    "source_uri": "data/eval/career-v1/documents/CAREER-014.txt",
+    "matter": "培训报名事项14",
+    "text": "【合成资料，非真实企业制度】培训报名事项14仅适用于采购部的经办专员；金额不低于14000元时，先由采购部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须采购部负责人审批。关联前置条款为CLAUSE-PRE-014。",
+    "expected": {
+      "approval_roles": [
+        "采购部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "14000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-014"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-015",
+    "source_uri": "data/eval/career-v1/documents/CAREER-015.docx",
+    "matter": "差旅申请事项15",
+    "text": "【合成资料，非真实企业制度】差旅申请事项15仅适用于运营部的经办专员；金额超过15000元时，先由运营部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须运营部负责人审批。关联前置条款为CLAUSE-PRE-015。",
+    "expected": {
+      "approval_roles": [
+        "运营部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "15000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-015"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-016",
+    "source_uri": "data/eval/career-v1/documents/CAREER-016.pdf",
+    "matter": "场地租用事项16",
+    "text": "【合成资料，非真实企业制度】场地租用事项16仅适用于研发部的经办专员；金额不低于16000元时，先由研发部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须研发部负责人审批。关联前置条款为CLAUSE-PRE-016。",
+    "expected": {
+      "approval_roles": [
+        "研发部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "16000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-016"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-017",
+    "source_uri": "data/eval/career-v1/documents/CAREER-017.md",
+    "matter": "资料借阅事项17",
+    "text": "【合成资料，非真实企业制度】资料借阅事项17仅适用于财务部的经办专员；金额超过17000元时，先由财务部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须财务部负责人审批。关联前置条款为CLAUSE-PRE-017。",
+    "expected": {
+      "approval_roles": [
+        "财务部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "17000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-017"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-018",
+    "source_uri": "data/eval/career-v1/documents/CAREER-018.txt",
+    "matter": "样机领用事项18",
+    "text": "【合成资料，非真实企业制度】样机领用事项18仅适用于行政部的经办专员；金额不低于18000元时，先由行政部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须行政部负责人审批。关联前置条款为CLAUSE-PRE-018。",
+    "expected": {
+      "approval_roles": [
+        "行政部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "18000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须行政部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-018"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-019",
+    "source_uri": "data/eval/career-v1/documents/CAREER-019.docx",
+    "matter": "设备采购事项19",
+    "text": "【合成资料，非真实企业制度】设备采购事项19仅适用于采购部的经办专员；金额超过19000元时，先由采购部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须采购部负责人审批。关联前置条款为CLAUSE-PRE-019。",
+    "expected": {
+      "approval_roles": [
+        "采购部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "19000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-019"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-020",
+    "source_uri": "data/eval/career-v1/documents/CAREER-020.pdf",
+    "matter": "培训报名事项20",
+    "text": "【合成资料，非真实企业制度】培训报名事项20仅适用于运营部的经办专员；金额不低于20000元时，先由运营部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须运营部负责人审批。关联前置条款为CLAUSE-PRE-020。",
+    "expected": {
+      "approval_roles": [
+        "运营部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "20000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-020"
+      ]
+    },
+    "split": "dev"
+  },
+  {
+    "id": "CAREER-021",
+    "source_uri": "data/eval/career-v1/documents/CAREER-021.md",
+    "matter": "差旅申请事项21",
+    "text": "【合成资料，非真实企业制度】差旅申请事项21仅适用于研发部的经办专员；金额超过21000元时，先由研发部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须研发部负责人审批。关联前置条款为CLAUSE-PRE-021。",
+    "expected": {
+      "approval_roles": [
+        "研发部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "21000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-021"
+      ]
+    },
+    "split": "holdout"
+  },
+  {
+    "id": "CAREER-022",
+    "source_uri": "data/eval/career-v1/documents/CAREER-022.txt",
+    "matter": "场地租用事项22",
+    "text": "【合成资料，非真实企业制度】场地租用事项22仅适用于财务部的经办专员；金额不低于22000元时，先由财务部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须财务部负责人审批。关联前置条款为CLAUSE-PRE-022。",
+    "expected": {
+      "approval_roles": [
+        "财务部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "22000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-022"
+      ]
+    },
+    "split": "holdout"
+  },
+  {
+    "id": "CAREER-023",
+    "source_uri": "data/eval/career-v1/documents/CAREER-023.docx",
+    "matter": "资料借阅事项23",
+    "text": "【合成资料，非真实企业制度】资料借阅事项23仅适用于行政部的经办专员；金额超过23000元时，先由行政部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须行政部负责人审批。关联前置条款为CLAUSE-PRE-023。",
+    "expected": {
+      "approval_roles": [
+        "行政部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "23000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须行政部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-023"
+      ]
+    },
+    "split": "holdout"
+  },
+  {
+    "id": "CAREER-024",
+    "source_uri": "data/eval/career-v1/documents/CAREER-024.pdf",
+    "matter": "样机领用事项24",
+    "text": "【合成资料，非真实企业制度】样机领用事项24仅适用于采购部的经办专员；金额不低于24000元时，先由采购部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须采购部负责人审批。关联前置条款为CLAUSE-PRE-024。",
+    "expected": {
+      "approval_roles": [
+        "采购部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "24000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-024"
+      ]
+    },
+    "split": "holdout"
+  },
+  {
+    "id": "CAREER-025",
+    "source_uri": "data/eval/career-v1/documents/CAREER-025.md",
+    "matter": "设备采购事项25",
+    "text": "【合成资料，非真实企业制度】设备采购事项25仅适用于运营部的经办专员；金额超过25000元时，先由运营部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须运营部负责人审批。关联前置条款为CLAUSE-PRE-025。",
+    "expected": {
+      "approval_roles": [
+        "运营部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "25000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-025"
+      ]
+    },
+    "split": "holdout"
+  },
+  {
+    "id": "CAREER-026",
+    "source_uri": "data/eval/career-v1/documents/CAREER-026.txt",
+    "matter": "培训报名事项26",
+    "text": "【合成资料，非真实企业制度】培训报名事项26仅适用于研发部的经办专员；金额不低于26000元时，先由研发部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须研发部负责人审批。关联前置条款为CLAUSE-PRE-026。",
+    "expected": {
+      "approval_roles": [
+        "研发部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "26000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-026"
+      ]
+    },
+    "split": "holdout"
+  },
+  {
+    "id": "CAREER-027",
+    "source_uri": "data/eval/career-v1/documents/CAREER-027.docx",
+    "matter": "差旅申请事项27",
+    "text": "【合成资料，非真实企业制度】差旅申请事项27仅适用于财务部的经办专员；金额超过27000元时，先由财务部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须财务部负责人审批。关联前置条款为CLAUSE-PRE-027。",
+    "expected": {
+      "approval_roles": [
+        "财务部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "27000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-027"
+      ]
+    },
+    "split": "holdout"
+  },
+  {
+    "id": "CAREER-028",
+    "source_uri": "data/eval/career-v1/documents/CAREER-028.pdf",
+    "matter": "场地租用事项28",
+    "text": "【合成资料，非真实企业制度】场地租用事项28仅适用于行政部的经办专员；金额不低于28000元时，先由行政部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须行政部负责人审批。关联前置条款为CLAUSE-PRE-028。",
+    "expected": {
+      "approval_roles": [
+        "行政部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "28000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须行政部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-028"
+      ]
+    },
+    "split": "holdout"
+  },
+  {
+    "id": "CAREER-029",
+    "source_uri": "data/eval/career-v1/documents/CAREER-029.md",
+    "matter": "资料借阅事项29",
+    "text": "【合成资料，非真实企业制度】资料借阅事项29仅适用于采购部的经办专员；金额超过29000元时，先由采购部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须采购部负责人审批。关联前置条款为CLAUSE-PRE-029。",
+    "expected": {
+      "approval_roles": [
+        "采购部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "29000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-029"
+      ]
+    },
+    "split": "holdout"
+  },
+  {
+    "id": "CAREER-030",
+    "source_uri": "data/eval/career-v1/documents/CAREER-030.txt",
+    "matter": "样机领用事项30",
+    "text": "【合成资料，非真实企业制度】样机领用事项30仅适用于运营部的经办专员；金额不低于30000元时，先由运营部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须运营部负责人审批。关联前置条款为CLAUSE-PRE-030。",
+    "expected": {
+      "approval_roles": [
+        "运营部负责人",
+        "合规负责人"
+      ],
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "30000",
+        "currency": "CNY"
+      },
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "effective_from": "2026-01-01",
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+      ],
+      "dependencies": [
+        "CLAUSE-PRE-030"
+      ]
+    },
+    "split": "holdout"
+  }
+]

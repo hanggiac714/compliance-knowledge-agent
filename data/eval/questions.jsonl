@@ -1,0 +1,12 @@
+{"id":"Q001","category":"approval_path","question":"采购金额超过10万元需要哪些审批？","expected_clause_ids":["CLAUSE-PROC-001"],"requires_source":true}
+{"id":"Q002","category":"required_material","question":"采购申请至少要准备哪些材料？","expected_clause_ids":["CLAUSE-PROC-002"],"requires_source":true}
+{"id":"Q003","category":"role","question":"合同签署前谁需要审核？","expected_clause_ids":["CLAUSE-CONTRACT-001"],"requires_source":true}
+{"id":"Q004","category":"exception","question":"标准合同没有改核心条款，还需要完整法务审核吗？","expected_clause_ids":["CLAUSE-CONTRACT-001"],"requires_source":true}
+{"id":"Q005","category":"required_material","question":"费用报销缺少发票时通常还缺什么依据？","expected_clause_ids":["CLAUSE-EXPENSE-001"],"requires_source":true}
+{"id":"Q006","category":"precondition","question":"采购付款前需要完成哪些前置条件？","expected_clause_ids":["CLAUSE-PAYMENT-001"],"requires_source":true}
+{"id":"Q007","category":"risk","question":"没有验收单可以直接提交采购付款吗？","expected_clause_ids":["CLAUSE-PAYMENT-001"],"requires_source":true}
+{"id":"Q008","category":"multi_hop","question":"采购金额超过10万元时，采购付款前分别涉及哪些角色和材料？","expected_clause_ids":["CLAUSE-PROC-001","CLAUSE-PAYMENT-001"],"requires_source":true}
+{"id":"Q009","category":"no_answer","question":"海外并购项目需要哪条制度审批？","expected_clause_ids":[],"requires_source":false}
+{"id":"Q010","category":"clarification","question":"这个业务需要谁审批？","expected_clause_ids":[],"requires_source":false}
+{"id":"Q011","category":"exception","question":"小额公共交通支出没有发票怎么办？","expected_clause_ids":["CLAUSE-EXPENSE-001"],"requires_source":true}
+{"id":"Q012","category":"precondition","question":"合同还没有法务审核但已经有验收单，能付款吗？","expected_clause_ids":["CLAUSE-CONTRACT-001","CLAUSE-PAYMENT-001"],"requires_source":true}

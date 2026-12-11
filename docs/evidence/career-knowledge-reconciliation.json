@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "http_status": 200,
+  "result": {
+    "consistent": true,
+    "checks": {
+      "clauses": true,
+      "sources": true,
+      "versions": true,
+      "relations": true,
+      "stable_revision": true
+    },
+    "revision": 7,
+    "digest": "f70e7ef5467b521bd35a796e648dca1633a70316d6db89c6978e1faf0164e56e",
+    "clauses_checked": 113,
+    "scope": "Bounded admin-only snapshot/node/property/relation reconciliation; no cross-store ACID claim"
+  }
+}

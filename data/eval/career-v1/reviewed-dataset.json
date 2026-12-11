@@ -1,0 +1,4042 @@
+{
+  "documents": [
+    {
+      "id": "DOC-UPLOAD-00b39fc464323625",
+      "name": "7dc6ec1645b8b9a9eff23d843eae7c14a621c646ed7e6d0b54e2a9eb7b4c6696.v2.normalized",
+      "uri": "data/policies/uploads/7dc6ec1645b8b9a9eff23d843eae7c14a621c646ed7e6d0b54e2a9eb7b4c6696.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "c502e7e56fabcc6f6b82cbb9e762b458a26510d145f62c17386e9d472afa997f",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/7dc6ec1645b8b9a9eff23d843eae7c14a621c646ed7e6d0b54e2a9eb7b4c6696.md",
+      "original_sha256": "7dc6ec1645b8b9a9eff23d843eae7c14a621c646ed7e6d0b54e2a9eb7b4c6696",
+      "source_format": ".md",
+      "normalization_uri": "data/policies/uploads/7dc6ec1645b8b9a9eff23d843eae7c14a621c646ed7e6d0b54e2a9eb7b4c6696.v2.locations.json",
+      "normalization_sha256": "eb3f319b0f0809537bda5a88e0cc7eb94d942aab3044b8a53f97327fa90bf2de"
+    },
+    {
+      "id": "DOC-UPLOAD-3e744e2874d62f78",
+      "name": "43ed511fd19aed3ae48db96bc6963eaf7d289b6b715b9cc449207162e2dcf7d1.v2.normalized",
+      "uri": "data/policies/uploads/43ed511fd19aed3ae48db96bc6963eaf7d289b6b715b9cc449207162e2dcf7d1.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "14c2611a4590f3ee7902c3dc09a9e77e5a8bd5269ef6c5c8e7589ff3f3ca47a2",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/43ed511fd19aed3ae48db96bc6963eaf7d289b6b715b9cc449207162e2dcf7d1.txt",
+      "original_sha256": "43ed511fd19aed3ae48db96bc6963eaf7d289b6b715b9cc449207162e2dcf7d1",
+      "source_format": ".txt",
+      "normalization_uri": "data/policies/uploads/43ed511fd19aed3ae48db96bc6963eaf7d289b6b715b9cc449207162e2dcf7d1.v2.locations.json",
+      "normalization_sha256": "59d62581bbf47a60aa3bb17ab73003f9954bd5f4c63eb0c14bc9c5d3584581fb"
+    },
+    {
+      "id": "DOC-UPLOAD-54aa3b75f608a00c",
+      "name": "069469c02a94402665cabe39f68ba10e786eb1f6f4da49eb1b2ac9b9933f7d91.v2.normalized",
+      "uri": "data/policies/uploads/069469c02a94402665cabe39f68ba10e786eb1f6f4da49eb1b2ac9b9933f7d91.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "588e391d0141fa9615b7e8ac71bd6c2862b661dd407cd66e7bbfaddc9d7d57cf",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/069469c02a94402665cabe39f68ba10e786eb1f6f4da49eb1b2ac9b9933f7d91.docx",
+      "original_sha256": "069469c02a94402665cabe39f68ba10e786eb1f6f4da49eb1b2ac9b9933f7d91",
+      "source_format": ".docx",
+      "normalization_uri": "data/policies/uploads/069469c02a94402665cabe39f68ba10e786eb1f6f4da49eb1b2ac9b9933f7d91.v2.locations.json",
+      "normalization_sha256": "e5cc1a3774922e13955ba54616d81489565f8edf92fd0bbc213b4efa5ce17e47"
+    },
+    {
+      "id": "DOC-UPLOAD-e4f7a5cd7db5d45e",
+      "name": "d80e9278af77d77207fa191ae0993a6f4999eff26306cb29a59ff7e670e13997.v2.normalized",
+      "uri": "data/policies/uploads/d80e9278af77d77207fa191ae0993a6f4999eff26306cb29a59ff7e670e13997.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "5c05fecfe46c5ca6b5bcfd30e6b3231783c5b913f6836493ddc57d5788e6d519",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/d80e9278af77d77207fa191ae0993a6f4999eff26306cb29a59ff7e670e13997.pdf",
+      "original_sha256": "d80e9278af77d77207fa191ae0993a6f4999eff26306cb29a59ff7e670e13997",
+      "source_format": ".pdf",
+      "normalization_uri": "data/policies/uploads/d80e9278af77d77207fa191ae0993a6f4999eff26306cb29a59ff7e670e13997.v2.locations.json",
+      "normalization_sha256": "34a653b8499e596cb767092a8053ef52196ea4d24706b37ceca8b870f6437eb7"
+    },
+    {
+      "id": "DOC-UPLOAD-a0bd00d2d5bcbec8",
+      "name": "43374a5a1473a795ea034c74e449d4066b78d661b4341ec3fc6f3a319c2369f1.v2.normalized",
+      "uri": "data/policies/uploads/43374a5a1473a795ea034c74e449d4066b78d661b4341ec3fc6f3a319c2369f1.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "e3b5dea7e8e7205f0707c8cced3f469156e10a4edbd74a1fe76c733bfc37d5c1",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/43374a5a1473a795ea034c74e449d4066b78d661b4341ec3fc6f3a319c2369f1.md",
+      "original_sha256": "43374a5a1473a795ea034c74e449d4066b78d661b4341ec3fc6f3a319c2369f1",
+      "source_format": ".md",
+      "normalization_uri": "data/policies/uploads/43374a5a1473a795ea034c74e449d4066b78d661b4341ec3fc6f3a319c2369f1.v2.locations.json",
+      "normalization_sha256": "a8e6a5db34b7e258c44bb2b6c03e1818423d47faff01b4edec1bff3ab7ba411f"
+    },
+    {
+      "id": "DOC-UPLOAD-ef03c9d18c38c3b7",
+      "name": "f5aab07f7064fee6d6f147943b7d6b729c82b8d2506cf7f8003b5fc2064b8213.v2.normalized",
+      "uri": "data/policies/uploads/f5aab07f7064fee6d6f147943b7d6b729c82b8d2506cf7f8003b5fc2064b8213.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "7efdfe7771fb17c6e2194c349cb729a0a79338ad2774ed54a3672a2ee482db75",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/f5aab07f7064fee6d6f147943b7d6b729c82b8d2506cf7f8003b5fc2064b8213.txt",
+      "original_sha256": "f5aab07f7064fee6d6f147943b7d6b729c82b8d2506cf7f8003b5fc2064b8213",
+      "source_format": ".txt",
+      "normalization_uri": "data/policies/uploads/f5aab07f7064fee6d6f147943b7d6b729c82b8d2506cf7f8003b5fc2064b8213.v2.locations.json",
+      "normalization_sha256": "1c1971cab2efa7126a8e8d39dccbd50aea82f30b24e605728acdcfc2bc845049"
+    },
+    {
+      "id": "DOC-UPLOAD-82abb906d86e59b0",
+      "name": "6c5e894a9efad95b85ce42de31a6005bc6d2b37349af1c46a5505c32f52b858f.v2.normalized",
+      "uri": "data/policies/uploads/6c5e894a9efad95b85ce42de31a6005bc6d2b37349af1c46a5505c32f52b858f.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "fd7b8d3e51268a8c950658dadc9260b8f11b0c17f8f663729ee723e73b23a7bb",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/6c5e894a9efad95b85ce42de31a6005bc6d2b37349af1c46a5505c32f52b858f.docx",
+      "original_sha256": "6c5e894a9efad95b85ce42de31a6005bc6d2b37349af1c46a5505c32f52b858f",
+      "source_format": ".docx",
+      "normalization_uri": "data/policies/uploads/6c5e894a9efad95b85ce42de31a6005bc6d2b37349af1c46a5505c32f52b858f.v2.locations.json",
+      "normalization_sha256": "61706756f412f80df86ea9299c0129644fae823e1c86426dc239e200d1693490"
+    },
+    {
+      "id": "DOC-UPLOAD-d8e16a3bb03b5c04",
+      "name": "a103d365b451d77bba1c60f32824cf1370a5be03a9999cfc18222f1f5eeb0476.v2.normalized",
+      "uri": "data/policies/uploads/a103d365b451d77bba1c60f32824cf1370a5be03a9999cfc18222f1f5eeb0476.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "d9637cf7061fd7bc338d02ef698043d86a12ed6317d4e0959671f6a373136a48",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/a103d365b451d77bba1c60f32824cf1370a5be03a9999cfc18222f1f5eeb0476.pdf",
+      "original_sha256": "a103d365b451d77bba1c60f32824cf1370a5be03a9999cfc18222f1f5eeb0476",
+      "source_format": ".pdf",
+      "normalization_uri": "data/policies/uploads/a103d365b451d77bba1c60f32824cf1370a5be03a9999cfc18222f1f5eeb0476.v2.locations.json",
+      "normalization_sha256": "1d944da482750830b4b015b2c1a74f8e36cedfe3fa9661566f01aed504125e5f"
+    },
+    {
+      "id": "DOC-UPLOAD-f1396873f4ad9242",
+      "name": "26770da79204aedc6cbbccf693b6d138b4b10ce641c0c1363225ed22f0e11769.v2.normalized",
+      "uri": "data/policies/uploads/26770da79204aedc6cbbccf693b6d138b4b10ce641c0c1363225ed22f0e11769.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "7c2a8c5253792d982135fb6b00cdaa470c00627b882206e9eb7786f2da244761",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/26770da79204aedc6cbbccf693b6d138b4b10ce641c0c1363225ed22f0e11769.md",
+      "original_sha256": "26770da79204aedc6cbbccf693b6d138b4b10ce641c0c1363225ed22f0e11769",
+      "source_format": ".md",
+      "normalization_uri": "data/policies/uploads/26770da79204aedc6cbbccf693b6d138b4b10ce641c0c1363225ed22f0e11769.v2.locations.json",
+      "normalization_sha256": "e3792ccb35bac2fa864c3657547d8d972ef2fed7b578a106cec17e565ba8f469"
+    },
+    {
+      "id": "DOC-UPLOAD-45e0aac77ee4319e",
+      "name": "342ceaf088310fd75b7e73c28a8f0c5126535d9c3a7665e6114738b9bb0489ef.v2.normalized",
+      "uri": "data/policies/uploads/342ceaf088310fd75b7e73c28a8f0c5126535d9c3a7665e6114738b9bb0489ef.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "54f2939ac494f994ca987e5bfaa19bcea7f12d1581ac4609910645d4a033f6c4",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/342ceaf088310fd75b7e73c28a8f0c5126535d9c3a7665e6114738b9bb0489ef.txt",
+      "original_sha256": "342ceaf088310fd75b7e73c28a8f0c5126535d9c3a7665e6114738b9bb0489ef",
+      "source_format": ".txt",
+      "normalization_uri": "data/policies/uploads/342ceaf088310fd75b7e73c28a8f0c5126535d9c3a7665e6114738b9bb0489ef.v2.locations.json",
+      "normalization_sha256": "4a157f7fb35db0fcd7a3c58ab23dc1372a72b22433c40e4ff00cbe5390882741"
+    },
+    {
+      "id": "DOC-UPLOAD-8550b9c09c43d50d",
+      "name": "6499f0923006a99f0c88e58dd7f05c54c1b7cad040cbd39ae72a3c5eb4e01d26.v2.normalized",
+      "uri": "data/policies/uploads/6499f0923006a99f0c88e58dd7f05c54c1b7cad040cbd39ae72a3c5eb4e01d26.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "dd216bb08494728a574b3d511a2615f160b11c6f092c6cafc78452e37d218f28",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/6499f0923006a99f0c88e58dd7f05c54c1b7cad040cbd39ae72a3c5eb4e01d26.docx",
+      "original_sha256": "6499f0923006a99f0c88e58dd7f05c54c1b7cad040cbd39ae72a3c5eb4e01d26",
+      "source_format": ".docx",
+      "normalization_uri": "data/policies/uploads/6499f0923006a99f0c88e58dd7f05c54c1b7cad040cbd39ae72a3c5eb4e01d26.v2.locations.json",
+      "normalization_sha256": "141f49e40695ea1257ac81dceff287f806e77571650f66d2476229d4cd9761d3"
+    },
+    {
+      "id": "DOC-UPLOAD-a0a0ff8902b4c738",
+      "name": "d17ecd5561f37694079a7421f714bc78dc3bb9d55b8a90a8d2d0bda7e69533d3.v2.normalized",
+      "uri": "data/policies/uploads/d17ecd5561f37694079a7421f714bc78dc3bb9d55b8a90a8d2d0bda7e69533d3.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "1937321b3bf9a07e7d67e98d72cc7b9d4530de1b8ed08650ed91df496809f5b8",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/d17ecd5561f37694079a7421f714bc78dc3bb9d55b8a90a8d2d0bda7e69533d3.pdf",
+      "original_sha256": "d17ecd5561f37694079a7421f714bc78dc3bb9d55b8a90a8d2d0bda7e69533d3",
+      "source_format": ".pdf",
+      "normalization_uri": "data/policies/uploads/d17ecd5561f37694079a7421f714bc78dc3bb9d55b8a90a8d2d0bda7e69533d3.v2.locations.json",
+      "normalization_sha256": "94f7e62be3af7d47c378c6c28ba8574b629d66ad3964f09c494c551a299d256b"
+    },
+    {
+      "id": "DOC-UPLOAD-7ed3274e8d947dbf",
+      "name": "212551a53c62aa7520cf6e3bbeed00ec986971a09304f05cbe308a75ca15c8da.v2.normalized",
+      "uri": "data/policies/uploads/212551a53c62aa7520cf6e3bbeed00ec986971a09304f05cbe308a75ca15c8da.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "167f214e7b8fb9e538333e270399f2727d315caac1a9f7a0b98bc9586d298a02",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/212551a53c62aa7520cf6e3bbeed00ec986971a09304f05cbe308a75ca15c8da.md",
+      "original_sha256": "212551a53c62aa7520cf6e3bbeed00ec986971a09304f05cbe308a75ca15c8da",
+      "source_format": ".md",
+      "normalization_uri": "data/policies/uploads/212551a53c62aa7520cf6e3bbeed00ec986971a09304f05cbe308a75ca15c8da.v2.locations.json",
+      "normalization_sha256": "acb6967cd403cc0070744f84733914c20a177197b03e644f2aa52e461f435f5a"
+    },
+    {
+      "id": "DOC-UPLOAD-3d602857ff9fa69a",
+      "name": "d722166c40898c87d4b31272e40cc71fac89d2e2a371e3e1599a13cbf6f35eca.v2.normalized",
+      "uri": "data/policies/uploads/d722166c40898c87d4b31272e40cc71fac89d2e2a371e3e1599a13cbf6f35eca.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "104b18bf03e39ddf07c90e891587c1eaa3042c7409b6b7c6fc1eba28ad557d24",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/d722166c40898c87d4b31272e40cc71fac89d2e2a371e3e1599a13cbf6f35eca.txt",
+      "original_sha256": "d722166c40898c87d4b31272e40cc71fac89d2e2a371e3e1599a13cbf6f35eca",
+      "source_format": ".txt",
+      "normalization_uri": "data/policies/uploads/d722166c40898c87d4b31272e40cc71fac89d2e2a371e3e1599a13cbf6f35eca.v2.locations.json",
+      "normalization_sha256": "b614b6fdf399cd800cd2a4799e9b9d77143283eb0d06e8c117914ad67a9ea215"
+    },
+    {
+      "id": "DOC-UPLOAD-9b46c83bd9aa4713",
+      "name": "1d52e87715b2fbe31e1e0685b129e59522d6ee85772feb9023d0143a634cd68e.v2.normalized",
+      "uri": "data/policies/uploads/1d52e87715b2fbe31e1e0685b129e59522d6ee85772feb9023d0143a634cd68e.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "11ef4d6db9b8012109a4b127093ae38fe15f3453fd082a2235dac13cd45cf93f",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/1d52e87715b2fbe31e1e0685b129e59522d6ee85772feb9023d0143a634cd68e.docx",
+      "original_sha256": "1d52e87715b2fbe31e1e0685b129e59522d6ee85772feb9023d0143a634cd68e",
+      "source_format": ".docx",
+      "normalization_uri": "data/policies/uploads/1d52e87715b2fbe31e1e0685b129e59522d6ee85772feb9023d0143a634cd68e.v2.locations.json",
+      "normalization_sha256": "1aa2d0575c0931a9ced8851125cc50f4fe920fa4c5deac9d6e50053f246dd16c"
+    },
+    {
+      "id": "DOC-UPLOAD-424d541f058ca3c1",
+      "name": "90957fef1f74675b8fa2bfaccb6ff808717a5a57db6e54fd20cbb93558fbda46.v2.normalized",
+      "uri": "data/policies/uploads/90957fef1f74675b8fa2bfaccb6ff808717a5a57db6e54fd20cbb93558fbda46.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "4bbdd38fd84f3ed9345565420e15401835d2c8db448215fafd6e683ff2f500da",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/90957fef1f74675b8fa2bfaccb6ff808717a5a57db6e54fd20cbb93558fbda46.pdf",
+      "original_sha256": "90957fef1f74675b8fa2bfaccb6ff808717a5a57db6e54fd20cbb93558fbda46",
+      "source_format": ".pdf",
+      "normalization_uri": "data/policies/uploads/90957fef1f74675b8fa2bfaccb6ff808717a5a57db6e54fd20cbb93558fbda46.v2.locations.json",
+      "normalization_sha256": "12d41c2d487a5982b240ef756f6a0dac73c7755965491cbee04cfd69498f9ba9"
+    },
+    {
+      "id": "DOC-UPLOAD-29631b80adda0391",
+      "name": "e998842d19a4ce3ac046c4bc8cf8af22d0b69581af25babddf8fcd56c9e1c4f6.v2.normalized",
+      "uri": "data/policies/uploads/e998842d19a4ce3ac046c4bc8cf8af22d0b69581af25babddf8fcd56c9e1c4f6.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "62492a2e7830679f6884675cc6071f4718221ed0f7bfb217204d94444d29dc7c",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/e998842d19a4ce3ac046c4bc8cf8af22d0b69581af25babddf8fcd56c9e1c4f6.md",
+      "original_sha256": "e998842d19a4ce3ac046c4bc8cf8af22d0b69581af25babddf8fcd56c9e1c4f6",
+      "source_format": ".md",
+      "normalization_uri": "data/policies/uploads/e998842d19a4ce3ac046c4bc8cf8af22d0b69581af25babddf8fcd56c9e1c4f6.v2.locations.json",
+      "normalization_sha256": "743fbe4baea398a1fb3be738ae9d02c414367113fa42461452ca9c34bf8448b6"
+    },
+    {
+      "id": "DOC-UPLOAD-b8129aa3895c8e32",
+      "name": "2d1131f42bd40b7fe12239d4f04cf190144d43750f58d11af945a2db3b10f9be.v2.normalized",
+      "uri": "data/policies/uploads/2d1131f42bd40b7fe12239d4f04cf190144d43750f58d11af945a2db3b10f9be.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "1946bf15af71a54a6c6a7922066b4e7132d3ce44eb902f78920cf5b06cf4c66a",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/2d1131f42bd40b7fe12239d4f04cf190144d43750f58d11af945a2db3b10f9be.txt",
+      "original_sha256": "2d1131f42bd40b7fe12239d4f04cf190144d43750f58d11af945a2db3b10f9be",
+      "source_format": ".txt",
+      "normalization_uri": "data/policies/uploads/2d1131f42bd40b7fe12239d4f04cf190144d43750f58d11af945a2db3b10f9be.v2.locations.json",
+      "normalization_sha256": "b8e1e04ba4a2e23f39df60c356da03296dda055f4c8d75e154a4ad713e5442ba"
+    },
+    {
+      "id": "DOC-UPLOAD-7eabd818a7428999",
+      "name": "e82551e99ef549ed78eae2232bec37dbfb4325fa7e7135b921fde5613aee34c5.v2.normalized",
+      "uri": "data/policies/uploads/e82551e99ef549ed78eae2232bec37dbfb4325fa7e7135b921fde5613aee34c5.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "77a9a08f7eef3c7e8217ca534cfa8456fc8f25198f39ec1db81b6549fec8dabd",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/e82551e99ef549ed78eae2232bec37dbfb4325fa7e7135b921fde5613aee34c5.docx",
+      "original_sha256": "e82551e99ef549ed78eae2232bec37dbfb4325fa7e7135b921fde5613aee34c5",
+      "source_format": ".docx",
+      "normalization_uri": "data/policies/uploads/e82551e99ef549ed78eae2232bec37dbfb4325fa7e7135b921fde5613aee34c5.v2.locations.json",
+      "normalization_sha256": "7cff32b95b0c2a9d58e4a4ad22247735904fed24d8917faeb8db932fa1291433"
+    },
+    {
+      "id": "DOC-UPLOAD-ec0ca55880eb74a5",
+      "name": "d569637752e7ba009057228ee73d1961e6db6453ff88520e62824d1d3272197a.v2.normalized",
+      "uri": "data/policies/uploads/d569637752e7ba009057228ee73d1961e6db6453ff88520e62824d1d3272197a.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "3cb53b8fe5ed767411ad73d30045d672ef5334c3e4a11d09ec328e8d349e76cd",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/d569637752e7ba009057228ee73d1961e6db6453ff88520e62824d1d3272197a.pdf",
+      "original_sha256": "d569637752e7ba009057228ee73d1961e6db6453ff88520e62824d1d3272197a",
+      "source_format": ".pdf",
+      "normalization_uri": "data/policies/uploads/d569637752e7ba009057228ee73d1961e6db6453ff88520e62824d1d3272197a.v2.locations.json",
+      "normalization_sha256": "85c2b5c037c3f4ad7b9b45ddf97645844eba344fa1e009eb31bba51229b78c50"
+    },
+    {
+      "id": "DOC-UPLOAD-4d57f7616f46babc",
+      "name": "6ce00bc9bf21143e42452205ce60ddb8870c776d15061ce03233839ebc3bd5f2.v2.normalized",
+      "uri": "data/policies/uploads/6ce00bc9bf21143e42452205ce60ddb8870c776d15061ce03233839ebc3bd5f2.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "bf909728d11024bd52b95073da8ba08e2d3aa6a78b77a240d70a6dd4265a2442",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/6ce00bc9bf21143e42452205ce60ddb8870c776d15061ce03233839ebc3bd5f2.md",
+      "original_sha256": "6ce00bc9bf21143e42452205ce60ddb8870c776d15061ce03233839ebc3bd5f2",
+      "source_format": ".md",
+      "normalization_uri": "data/policies/uploads/6ce00bc9bf21143e42452205ce60ddb8870c776d15061ce03233839ebc3bd5f2.v2.locations.json",
+      "normalization_sha256": "3959b3cd5a90579404c70875b048c7167d25ffb96ddd350e8e6565465bf12ad1"
+    },
+    {
+      "id": "DOC-UPLOAD-1f91b383b5688d8d",
+      "name": "b1677403cb3927c49e8ad9103fe07ec71545da63d67a260c86cadc9330bf73cc.v2.normalized",
+      "uri": "data/policies/uploads/b1677403cb3927c49e8ad9103fe07ec71545da63d67a260c86cadc9330bf73cc.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "39f2e600845a316a447fd8259773b02b59d2161e5bdf1babf65c14a5d56b74bc",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/b1677403cb3927c49e8ad9103fe07ec71545da63d67a260c86cadc9330bf73cc.txt",
+      "original_sha256": "b1677403cb3927c49e8ad9103fe07ec71545da63d67a260c86cadc9330bf73cc",
+      "source_format": ".txt",
+      "normalization_uri": "data/policies/uploads/b1677403cb3927c49e8ad9103fe07ec71545da63d67a260c86cadc9330bf73cc.v2.locations.json",
+      "normalization_sha256": "a1882a0e533c9bf815e9246a5ab2d16b4f6dd5e5f8325a3126c3fdbcb6837e39"
+    },
+    {
+      "id": "DOC-UPLOAD-4b070b733b0b9c86",
+      "name": "97bab92893ffb1a48573f229d33d6d5aa52fb3061e9fc0be1a24dceb5bbf6847.v2.normalized",
+      "uri": "data/policies/uploads/97bab92893ffb1a48573f229d33d6d5aa52fb3061e9fc0be1a24dceb5bbf6847.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "72f393a73b0cc7e7231263956cfb4359ff884dd11a091bb9ef2f99949822eb9f",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/97bab92893ffb1a48573f229d33d6d5aa52fb3061e9fc0be1a24dceb5bbf6847.docx",
+      "original_sha256": "97bab92893ffb1a48573f229d33d6d5aa52fb3061e9fc0be1a24dceb5bbf6847",
+      "source_format": ".docx",
+      "normalization_uri": "data/policies/uploads/97bab92893ffb1a48573f229d33d6d5aa52fb3061e9fc0be1a24dceb5bbf6847.v2.locations.json",
+      "normalization_sha256": "298d6992d67bca91fa0cc7285ad37813d38db838738df74a591760cea6d7a1aa"
+    },
+    {
+      "id": "DOC-UPLOAD-0167903aae604ee3",
+      "name": "08c6ee2f0a7f881d69cf73c2bf1446e3c65e8c99cce02e463ef6145f8e62a544.v2.normalized",
+      "uri": "data/policies/uploads/08c6ee2f0a7f881d69cf73c2bf1446e3c65e8c99cce02e463ef6145f8e62a544.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "372b133ac07f84cce25bf9fcbcb2c738f4d32041a676b0b5ec884f2ddd3559b5",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/08c6ee2f0a7f881d69cf73c2bf1446e3c65e8c99cce02e463ef6145f8e62a544.pdf",
+      "original_sha256": "08c6ee2f0a7f881d69cf73c2bf1446e3c65e8c99cce02e463ef6145f8e62a544",
+      "source_format": ".pdf",
+      "normalization_uri": "data/policies/uploads/08c6ee2f0a7f881d69cf73c2bf1446e3c65e8c99cce02e463ef6145f8e62a544.v2.locations.json",
+      "normalization_sha256": "acb93b22db59b257f5772a89f60041d567d19b43688d468fbdf0761d5b482596"
+    },
+    {
+      "id": "DOC-UPLOAD-ccc940abfb327e76",
+      "name": "2e7e7f170169f3e1f4ab510535806b15a2c2427552586c8d4fcc6ae92f5c8c86.v2.normalized",
+      "uri": "data/policies/uploads/2e7e7f170169f3e1f4ab510535806b15a2c2427552586c8d4fcc6ae92f5c8c86.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "7ba9b9c880afcd39cafc295b914ba03139f11b04404da40d6603b81042a7d74c",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/2e7e7f170169f3e1f4ab510535806b15a2c2427552586c8d4fcc6ae92f5c8c86.md",
+      "original_sha256": "2e7e7f170169f3e1f4ab510535806b15a2c2427552586c8d4fcc6ae92f5c8c86",
+      "source_format": ".md",
+      "normalization_uri": "data/policies/uploads/2e7e7f170169f3e1f4ab510535806b15a2c2427552586c8d4fcc6ae92f5c8c86.v2.locations.json",
+      "normalization_sha256": "91625b80e607dcc0fff4952ff7608b04f5a68358ba17524818e1403b2ba3a305"
+    },
+    {
+      "id": "DOC-UPLOAD-ed0271993b2cd24d",
+      "name": "84b5bb1f8188223403d340a1ace0fdb12939163191a9358fc58d6fbb528a1df0.v2.normalized",
+      "uri": "data/policies/uploads/84b5bb1f8188223403d340a1ace0fdb12939163191a9358fc58d6fbb528a1df0.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "c15fdb2e8f7e614fb491db6daba90f64f230f1c7af94062bd00e36bbd591b136",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/84b5bb1f8188223403d340a1ace0fdb12939163191a9358fc58d6fbb528a1df0.txt",
+      "original_sha256": "84b5bb1f8188223403d340a1ace0fdb12939163191a9358fc58d6fbb528a1df0",
+      "source_format": ".txt",
+      "normalization_uri": "data/policies/uploads/84b5bb1f8188223403d340a1ace0fdb12939163191a9358fc58d6fbb528a1df0.v2.locations.json",
+      "normalization_sha256": "ce294f648654dcda64c62da5cd194bf265124613657081c737f1c1f157e607ba"
+    },
+    {
+      "id": "DOC-UPLOAD-13c339f5e5fbdd65",
+      "name": "4fef67aad09a54bd9ae1a1e595d6efe35dfac6ffddb33fc5afb46da8423f912d.v2.normalized",
+      "uri": "data/policies/uploads/4fef67aad09a54bd9ae1a1e595d6efe35dfac6ffddb33fc5afb46da8423f912d.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "618fd1a9b5a71253c057d5f5ec0888fcb6b01dcc62a3176d03155661e7fc401b",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/4fef67aad09a54bd9ae1a1e595d6efe35dfac6ffddb33fc5afb46da8423f912d.docx",
+      "original_sha256": "4fef67aad09a54bd9ae1a1e595d6efe35dfac6ffddb33fc5afb46da8423f912d",
+      "source_format": ".docx",
+      "normalization_uri": "data/policies/uploads/4fef67aad09a54bd9ae1a1e595d6efe35dfac6ffddb33fc5afb46da8423f912d.v2.locations.json",
+      "normalization_sha256": "49135a284ab867a0a57b1822fc2a9073a43d3664f393d3941b3707d037b8308b"
+    },
+    {
+      "id": "DOC-UPLOAD-667aced4d637383a",
+      "name": "68021b64878f964a1348c22c001d8675aa4c4f4c7f3138f34313821a7ce3f45f.v2.normalized",
+      "uri": "data/policies/uploads/68021b64878f964a1348c22c001d8675aa4c4f4c7f3138f34313821a7ce3f45f.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "49d23e7f6ea1df82e61917d1316013a3ec92a5644e71f95f2149d31dc8f76b7f",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/68021b64878f964a1348c22c001d8675aa4c4f4c7f3138f34313821a7ce3f45f.pdf",
+      "original_sha256": "68021b64878f964a1348c22c001d8675aa4c4f4c7f3138f34313821a7ce3f45f",
+      "source_format": ".pdf",
+      "normalization_uri": "data/policies/uploads/68021b64878f964a1348c22c001d8675aa4c4f4c7f3138f34313821a7ce3f45f.v2.locations.json",
+      "normalization_sha256": "822f633f1701470af647b0750ded16331f85e821e2af31428e20b92181bd2c68"
+    },
+    {
+      "id": "DOC-UPLOAD-67207d7758654b58",
+      "name": "24f49bfd43e3dabea9a725b8a7bb2a76115d35bc44cbf6a6a218b25e52a8e9cb.v2.normalized",
+      "uri": "data/policies/uploads/24f49bfd43e3dabea9a725b8a7bb2a76115d35bc44cbf6a6a218b25e52a8e9cb.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "f1f175e613bc6049ded4547c4c9dd7b1a15a59272ce27c5826b5d7d331f3c3a7",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/24f49bfd43e3dabea9a725b8a7bb2a76115d35bc44cbf6a6a218b25e52a8e9cb.md",
+      "original_sha256": "24f49bfd43e3dabea9a725b8a7bb2a76115d35bc44cbf6a6a218b25e52a8e9cb",
+      "source_format": ".md",
+      "normalization_uri": "data/policies/uploads/24f49bfd43e3dabea9a725b8a7bb2a76115d35bc44cbf6a6a218b25e52a8e9cb.v2.locations.json",
+      "normalization_sha256": "2dc371b0bbbcedf4481e05b3204f7a08fcb5db79581a91e71cb8b5007ca08477"
+    },
+    {
+      "id": "DOC-UPLOAD-3992c765fe4d0933",
+      "name": "3a72f74d38d11e40714ec92d376a71f269c59b74c7dabfffc16d4dbda2904eb8.v2.normalized",
+      "uri": "data/policies/uploads/3a72f74d38d11e40714ec92d376a71f269c59b74c7dabfffc16d4dbda2904eb8.v2.normalized.md",
+      "page": null,
+      "section": null,
+      "sha256": "c712b7836c50f9188bd13c40f2646db558ec924ac06b241c9eefe22a0709061d",
+      "synthetic": true,
+      "original_uri": "data/policies/uploads/3a72f74d38d11e40714ec92d376a71f269c59b74c7dabfffc16d4dbda2904eb8.txt",
+      "original_sha256": "3a72f74d38d11e40714ec92d376a71f269c59b74c7dabfffc16d4dbda2904eb8",
+      "source_format": ".txt",
+      "normalization_uri": "data/policies/uploads/3a72f74d38d11e40714ec92d376a71f269c59b74c7dabfffc16d4dbda2904eb8.v2.locations.json",
+      "normalization_sha256": "bb6b4c530e53016e06b1f5143c3db589f3e8edec7797a9d3130c854f555ef54a"
+    },
+    {
+      "id": "DOC-CAREER-PRE",
+      "name": "合成前置制度",
+      "uri": "data/eval/career-v1/supporting-preconditions.md",
+      "page": null,
+      "section": null,
+      "sha256": "f9a5b2fd7bf0bdea531c819db90d73c6c20e29fd1227b4f56834f50bc8cc5e66",
+      "synthetic": true,
+      "original_uri": null,
+      "original_sha256": null,
+      "source_format": null,
+      "normalization_uri": null,
+      "normalization_sha256": null
+    },
+    {
+      "id": "DOC-CAREER-PAIRS",
+      "name": "合成差异制度",
+      "uri": "data/eval/career-v1/supporting-review-pairs.md",
+      "page": null,
+      "section": null,
+      "sha256": "0679392f49189e2b5b56a14e7437c4314fa2c81f5bf3151dc379a3595f89426d",
+      "synthetic": true,
+      "original_uri": null,
+      "original_sha256": null,
+      "source_format": null,
+      "normalization_uri": null,
+      "normalization_sha256": null
+    }
+  ],
+  "versions": [
+    {
+      "id": "VER-CAREER-001",
+      "policy_id": "POL-CAREER-001",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-002",
+      "policy_id": "POL-CAREER-002",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-003",
+      "policy_id": "POL-CAREER-003",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-004",
+      "policy_id": "POL-CAREER-004",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-005",
+      "policy_id": "POL-CAREER-005",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-006",
+      "policy_id": "POL-CAREER-006",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-007",
+      "policy_id": "POL-CAREER-007",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-008",
+      "policy_id": "POL-CAREER-008",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-009",
+      "policy_id": "POL-CAREER-009",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-010",
+      "policy_id": "POL-CAREER-010",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-011",
+      "policy_id": "POL-CAREER-011",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-012",
+      "policy_id": "POL-CAREER-012",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-013",
+      "policy_id": "POL-CAREER-013",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-014",
+      "policy_id": "POL-CAREER-014",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-015",
+      "policy_id": "POL-CAREER-015",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-016",
+      "policy_id": "POL-CAREER-016",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-017",
+      "policy_id": "POL-CAREER-017",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-018",
+      "policy_id": "POL-CAREER-018",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-019",
+      "policy_id": "POL-CAREER-019",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-020",
+      "policy_id": "POL-CAREER-020",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-021",
+      "policy_id": "POL-CAREER-021",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-022",
+      "policy_id": "POL-CAREER-022",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-023",
+      "policy_id": "POL-CAREER-023",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-024",
+      "policy_id": "POL-CAREER-024",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-025",
+      "policy_id": "POL-CAREER-025",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-026",
+      "policy_id": "POL-CAREER-026",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-027",
+      "policy_id": "POL-CAREER-027",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-028",
+      "policy_id": "POL-CAREER-028",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-029",
+      "policy_id": "POL-CAREER-029",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-030",
+      "policy_id": "POL-CAREER-030",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-PRE",
+      "policy_id": "POL-CAREER-PRE",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-CAREER-PAIRS",
+      "policy_id": "POL-CAREER-PAIRS",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "CLAUSE-CAREER-001",
+      "version_id": "VER-CAREER-001",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】设备采购事项01仅适用于研发部的经办专员；金额超过1000元时，先由研发部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须研发部负责人审批。关联前置条款为CLAUSE-PRE-001。",
+      "source_id": "DOC-UPLOAD-00b39fc464323625",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "设备采购事项01"
+      ],
+      "approval_roles": [
+        "研发部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "研发部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "1000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-001"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-002",
+      "version_id": "VER-CAREER-002",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】培训报名事项02仅适用于财务部的经办专员；金额不低于2000元时，先由财务部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须财务部负责人审批。关联前置条款为CLAUSE-PRE-002。",
+      "source_id": "DOC-UPLOAD-3e744e2874d62f78",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "培训报名事项02"
+      ],
+      "approval_roles": [
+        "财务部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "财务部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "2000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-002"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-003",
+      "version_id": "VER-CAREER-003",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】差旅申请事项03仅适用于行政部的经办专员；金额超过3000元时，先由行政部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须行政部负责人审批。关联前置条款为CLAUSE-PRE-003。",
+      "source_id": "DOC-UPLOAD-54aa3b75f608a00c",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "差旅申请事项03"
+      ],
+      "approval_roles": [
+        "行政部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "行政部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "3000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须行政部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-003"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-004",
+      "version_id": "VER-CAREER-004",
+      "title": "原文片段 1 / 第1页",
+      "text": "【合成资料，非真实企业制度】场地租用事项04仅适用于采购部的经办专员； 金额不低于4000元时，先由采购部负责人、再由合规负责人审批。 须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对， 但仍须采购部负责人审批。关联前置条款为CLAUSE-PRE-004。",
+      "source_id": "DOC-UPLOAD-e4f7a5cd7db5d45e",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": 1,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "场地租用事项04"
+      ],
+      "approval_roles": [
+        "采购部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "采购部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "4000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对， 但仍须采购部负责人审批"
+      ],
+      "allowed_roles": [
+        "compliance"
+      ],
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-004"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-005",
+      "version_id": "VER-CAREER-005",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】资料借阅事项05仅适用于运营部的经办专员；金额超过5000元时，先由运营部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须运营部负责人审批。关联前置条款为CLAUSE-PRE-005。",
+      "source_id": "DOC-UPLOAD-a0bd00d2d5bcbec8",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "资料借阅事项05"
+      ],
+      "approval_roles": [
+        "运营部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "运营部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "5000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-005"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-006",
+      "version_id": "VER-CAREER-006",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】样机领用事项06仅适用于研发部的经办专员；金额不低于6000元时，先由研发部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须研发部负责人审批。关联前置条款为CLAUSE-PRE-006。",
+      "source_id": "DOC-UPLOAD-ef03c9d18c38c3b7",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "样机领用事项06"
+      ],
+      "approval_roles": [
+        "研发部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "研发部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "6000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-006"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-007",
+      "version_id": "VER-CAREER-007",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】设备采购事项07仅适用于财务部的经办专员；金额超过7000元时，先由财务部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须财务部负责人审批。关联前置条款为CLAUSE-PRE-007。",
+      "source_id": "DOC-UPLOAD-82abb906d86e59b0",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "设备采购事项07"
+      ],
+      "approval_roles": [
+        "财务部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "财务部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "7000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-007"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-008",
+      "version_id": "VER-CAREER-008",
+      "title": "原文片段 1 / 第1页",
+      "text": "【合成资料，非真实企业制度】培训报名事项08仅适用于行政部的经办专员； 金额不低于8000元时，先由行政部负责人、再由合规负责人审批。 须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对， 但仍须行政部负责人审批。关联前置条款为CLAUSE-PRE-008。",
+      "source_id": "DOC-UPLOAD-d8e16a3bb03b5c04",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": 1,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "培训报名事项08"
+      ],
+      "approval_roles": [
+        "行政部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "行政部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "8000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对， 但仍须行政部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-008"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-009",
+      "version_id": "VER-CAREER-009",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】差旅申请事项09仅适用于采购部的经办专员；金额超过9000元时，先由采购部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须采购部负责人审批。关联前置条款为CLAUSE-PRE-009。",
+      "source_id": "DOC-UPLOAD-f1396873f4ad9242",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "差旅申请事项09"
+      ],
+      "approval_roles": [
+        "采购部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "采购部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "9000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+      ],
+      "allowed_roles": [
+        "compliance"
+      ],
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-009"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-010",
+      "version_id": "VER-CAREER-010",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】场地租用事项10仅适用于运营部的经办专员；金额不低于10000元时，先由运营部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须运营部负责人审批。关联前置条款为CLAUSE-PRE-010。",
+      "source_id": "DOC-UPLOAD-45e0aac77ee4319e",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "场地租用事项10"
+      ],
+      "approval_roles": [
+        "运营部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "运营部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "10000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-010"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-011",
+      "version_id": "VER-CAREER-011",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】资料借阅事项11仅适用于研发部的经办专员；金额超过11000元时，先由研发部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须研发部负责人审批。关联前置条款为CLAUSE-PRE-011。",
+      "source_id": "DOC-UPLOAD-8550b9c09c43d50d",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "资料借阅事项11"
+      ],
+      "approval_roles": [
+        "研发部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "研发部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "11000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-011"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-012",
+      "version_id": "VER-CAREER-012",
+      "title": "原文片段 1 / 第1页",
+      "text": "【合成资料，非真实企业制度】样机领用事项12仅适用于财务部的经办专员； 金额不低于12000元时，先由财务部负责人、再由合规负责人审批。 须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对， 但仍须财务部负责人审批。关联前置条款为CLAUSE-PRE-012。",
+      "source_id": "DOC-UPLOAD-a0a0ff8902b4c738",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": 1,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "样机领用事项12"
+      ],
+      "approval_roles": [
+        "财务部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "财务部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "12000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对， 但仍须财务部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-012"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-013",
+      "version_id": "VER-CAREER-013",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】设备采购事项13仅适用于行政部的经办专员；金额超过13000元时，先由行政部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须行政部负责人审批。关联前置条款为CLAUSE-PRE-013。",
+      "source_id": "DOC-UPLOAD-7ed3274e8d947dbf",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "设备采购事项13"
+      ],
+      "approval_roles": [
+        "行政部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "行政部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "13000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须行政部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-013"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-014",
+      "version_id": "VER-CAREER-014",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】培训报名事项14仅适用于采购部的经办专员；金额不低于14000元时，先由采购部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须采购部负责人审批。关联前置条款为CLAUSE-PRE-014。",
+      "source_id": "DOC-UPLOAD-3d602857ff9fa69a",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "培训报名事项14"
+      ],
+      "approval_roles": [
+        "采购部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "采购部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "14000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+      ],
+      "allowed_roles": [
+        "compliance"
+      ],
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-014"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-015",
+      "version_id": "VER-CAREER-015",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】差旅申请事项15仅适用于运营部的经办专员；金额超过15000元时，先由运营部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须运营部负责人审批。关联前置条款为CLAUSE-PRE-015。",
+      "source_id": "DOC-UPLOAD-9b46c83bd9aa4713",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "差旅申请事项15"
+      ],
+      "approval_roles": [
+        "运营部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "运营部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "15000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-015"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-016",
+      "version_id": "VER-CAREER-016",
+      "title": "原文片段 1 / 第1页",
+      "text": "【合成资料，非真实企业制度】场地租用事项16仅适用于研发部的经办专员； 金额不低于16000元时，先由研发部负责人、再由合规负责人审批。 须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对， 但仍须研发部负责人审批。关联前置条款为CLAUSE-PRE-016。",
+      "source_id": "DOC-UPLOAD-424d541f058ca3c1",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": 1,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "场地租用事项16"
+      ],
+      "approval_roles": [
+        "研发部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "研发部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "16000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对， 但仍须研发部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-016"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-017",
+      "version_id": "VER-CAREER-017",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】资料借阅事项17仅适用于财务部的经办专员；金额超过17000元时，先由财务部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须财务部负责人审批。关联前置条款为CLAUSE-PRE-017。",
+      "source_id": "DOC-UPLOAD-29631b80adda0391",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "资料借阅事项17"
+      ],
+      "approval_roles": [
+        "财务部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "财务部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "17000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-017"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-018",
+      "version_id": "VER-CAREER-018",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】样机领用事项18仅适用于行政部的经办专员；金额不低于18000元时，先由行政部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须行政部负责人审批。关联前置条款为CLAUSE-PRE-018。",
+      "source_id": "DOC-UPLOAD-b8129aa3895c8e32",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "样机领用事项18"
+      ],
+      "approval_roles": [
+        "行政部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "行政部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "18000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须行政部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-018"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-019",
+      "version_id": "VER-CAREER-019",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】设备采购事项19仅适用于采购部的经办专员；金额超过19000元时，先由采购部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须采购部负责人审批。关联前置条款为CLAUSE-PRE-019。",
+      "source_id": "DOC-UPLOAD-7eabd818a7428999",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "设备采购事项19"
+      ],
+      "approval_roles": [
+        "采购部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "采购部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "19000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+      ],
+      "allowed_roles": [
+        "compliance"
+      ],
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-019"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-020",
+      "version_id": "VER-CAREER-020",
+      "title": "原文片段 1 / 第1页",
+      "text": "【合成资料，非真实企业制度】培训报名事项20仅适用于运营部的经办专员； 金额不低于20000元时，先由运营部负责人、再由合规负责人审批。 须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对， 但仍须运营部负责人审批。关联前置条款为CLAUSE-PRE-020。",
+      "source_id": "DOC-UPLOAD-ec0ca55880eb74a5",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": 1,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "培训报名事项20"
+      ],
+      "approval_roles": [
+        "运营部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "运营部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "20000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对， 但仍须运营部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-020"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-021",
+      "version_id": "VER-CAREER-021",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】差旅申请事项21仅适用于研发部的经办专员；金额超过21000元时，先由研发部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须研发部负责人审批。关联前置条款为CLAUSE-PRE-021。",
+      "source_id": "DOC-UPLOAD-4d57f7616f46babc",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "差旅申请事项21"
+      ],
+      "approval_roles": [
+        "研发部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "研发部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "21000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-021"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-022",
+      "version_id": "VER-CAREER-022",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】场地租用事项22仅适用于财务部的经办专员；金额不低于22000元时，先由财务部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须财务部负责人审批。关联前置条款为CLAUSE-PRE-022。",
+      "source_id": "DOC-UPLOAD-1f91b383b5688d8d",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "场地租用事项22"
+      ],
+      "approval_roles": [
+        "财务部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "财务部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "22000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-022"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-023",
+      "version_id": "VER-CAREER-023",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】资料借阅事项23仅适用于行政部的经办专员；金额超过23000元时，先由行政部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须行政部负责人审批。关联前置条款为CLAUSE-PRE-023。",
+      "source_id": "DOC-UPLOAD-4b070b733b0b9c86",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "资料借阅事项23"
+      ],
+      "approval_roles": [
+        "行政部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "行政部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "23000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须行政部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-023"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-024",
+      "version_id": "VER-CAREER-024",
+      "title": "原文片段 1 / 第1页",
+      "text": "【合成资料，非真实企业制度】样机领用事项24仅适用于采购部的经办专员； 金额不低于24000元时，先由采购部负责人、再由合规负责人审批。 须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对， 但仍须采购部负责人审批。关联前置条款为CLAUSE-PRE-024。",
+      "source_id": "DOC-UPLOAD-0167903aae604ee3",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": 1,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "样机领用事项24"
+      ],
+      "approval_roles": [
+        "采购部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "采购部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "24000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对， 但仍须采购部负责人审批"
+      ],
+      "allowed_roles": [
+        "compliance"
+      ],
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-024"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-025",
+      "version_id": "VER-CAREER-025",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】设备采购事项25仅适用于运营部的经办专员；金额超过25000元时，先由运营部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须运营部负责人审批。关联前置条款为CLAUSE-PRE-025。",
+      "source_id": "DOC-UPLOAD-ccc940abfb327e76",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "设备采购事项25"
+      ],
+      "approval_roles": [
+        "运营部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "运营部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "25000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-025"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-026",
+      "version_id": "VER-CAREER-026",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】培训报名事项26仅适用于研发部的经办专员；金额不低于26000元时，先由研发部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须研发部负责人审批。关联前置条款为CLAUSE-PRE-026。",
+      "source_id": "DOC-UPLOAD-ed0271993b2cd24d",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "培训报名事项26"
+      ],
+      "approval_roles": [
+        "研发部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "研发部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "26000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-026"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-027",
+      "version_id": "VER-CAREER-027",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】差旅申请事项27仅适用于财务部的经办专员；金额超过27000元时，先由财务部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须财务部负责人审批。关联前置条款为CLAUSE-PRE-027。",
+      "source_id": "DOC-UPLOAD-13c339f5e5fbdd65",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "差旅申请事项27"
+      ],
+      "approval_roles": [
+        "财务部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "财务部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "27000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-027"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-028",
+      "version_id": "VER-CAREER-028",
+      "title": "原文片段 1 / 第1页",
+      "text": "【合成资料，非真实企业制度】场地租用事项28仅适用于行政部的经办专员； 金额不低于28000元时，先由行政部负责人、再由合规负责人审批。 须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对， 但仍须行政部负责人审批。关联前置条款为CLAUSE-PRE-028。",
+      "source_id": "DOC-UPLOAD-667aced4d637383a",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": 1,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "场地租用事项28"
+      ],
+      "approval_roles": [
+        "行政部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "行政部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "28000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对， 但仍须行政部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-028"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-029",
+      "version_id": "VER-CAREER-029",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】资料借阅事项29仅适用于采购部的经办专员；金额超过29000元时，先由采购部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须采购部负责人审批。关联前置条款为CLAUSE-PRE-029。",
+      "source_id": "DOC-UPLOAD-67207d7758654b58",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "资料借阅事项29"
+      ],
+      "approval_roles": [
+        "采购部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "采购部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "29000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+      ],
+      "allowed_roles": [
+        "compliance"
+      ],
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-029"
+      ]
+    },
+    {
+      "id": "CLAUSE-CAREER-030",
+      "version_id": "VER-CAREER-030",
+      "title": "原文片段 1",
+      "text": "【合成资料，非真实企业制度】样机领用事项30仅适用于运营部的经办专员；金额不低于30000元时，先由运营部负责人、再由合规负责人审批。须提交申请表和预算清单。2026-01-01生效。采用标准模板时可简化材料核对，但仍须运营部负责人审批。关联前置条款为CLAUSE-PRE-030。",
+      "source_id": "DOC-UPLOAD-3992c765fe4d0933",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": 1,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "样机领用事项30"
+      ],
+      "approval_roles": [
+        "运营部负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "运营部负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gte",
+        "value": "30000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申请表",
+        "预算清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [
+        "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+      ],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": [
+        "CLAUSE-PRE-030"
+      ]
+    },
+    {
+      "id": "CLAUSE-PRE-001",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款1",
+      "text": "合成前置事项01应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 3,
+        "line_end": 3,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项01"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-002",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款2",
+      "text": "合成前置事项02应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项02"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-003",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款3",
+      "text": "合成前置事项03应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 7,
+        "line_end": 7,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项03"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-004",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款4",
+      "text": "合成前置事项04应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 9,
+        "line_end": 9,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项04"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-005",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款5",
+      "text": "合成前置事项05应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 11,
+        "line_end": 11,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项05"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-006",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款6",
+      "text": "合成前置事项06应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 13,
+        "line_end": 13,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项06"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-007",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款7",
+      "text": "合成前置事项07应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 15,
+        "line_end": 15,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项07"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-008",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款8",
+      "text": "合成前置事项08应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 17,
+        "line_end": 17,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项08"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-009",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款9",
+      "text": "合成前置事项09应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 19,
+        "line_end": 19,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项09"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-010",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款10",
+      "text": "合成前置事项10应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 21,
+        "line_end": 21,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项10"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-011",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款11",
+      "text": "合成前置事项11应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 23,
+        "line_end": 23,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项11"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-012",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款12",
+      "text": "合成前置事项12应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 25,
+        "line_end": 25,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项12"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-013",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款13",
+      "text": "合成前置事项13应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 27,
+        "line_end": 27,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项13"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-014",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款14",
+      "text": "合成前置事项14应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 29,
+        "line_end": 29,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项14"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-015",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款15",
+      "text": "合成前置事项15应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 31,
+        "line_end": 31,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项15"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-016",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款16",
+      "text": "合成前置事项16应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 33,
+        "line_end": 33,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项16"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-017",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款17",
+      "text": "合成前置事项17应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 35,
+        "line_end": 35,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项17"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-018",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款18",
+      "text": "合成前置事项18应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 37,
+        "line_end": 37,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项18"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-019",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款19",
+      "text": "合成前置事项19应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 39,
+        "line_end": 39,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项19"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-020",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款20",
+      "text": "合成前置事项20应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 41,
+        "line_end": 41,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项20"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-021",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款21",
+      "text": "合成前置事项21应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 43,
+        "line_end": 43,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项21"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-022",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款22",
+      "text": "合成前置事项22应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 45,
+        "line_end": 45,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项22"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-023",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款23",
+      "text": "合成前置事项23应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 47,
+        "line_end": 47,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项23"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-024",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款24",
+      "text": "合成前置事项24应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 49,
+        "line_end": 49,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项24"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-025",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款25",
+      "text": "合成前置事项25应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 51,
+        "line_end": 51,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项25"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-026",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款26",
+      "text": "合成前置事项26应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 53,
+        "line_end": 53,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项26"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-027",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款27",
+      "text": "合成前置事项27应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 55,
+        "line_end": 55,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项27"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-028",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款28",
+      "text": "合成前置事项28应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 57,
+        "line_end": 57,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项28"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-029",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款29",
+      "text": "合成前置事项29应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 59,
+        "line_end": 59,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项29"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PRE-030",
+      "version_id": "VER-CAREER-PRE",
+      "title": "前置条款30",
+      "text": "合成前置事项30应先完成预算登记并保存登记回执。",
+      "source_id": "DOC-CAREER-PRE",
+      "location": {
+        "line_start": 61,
+        "line_end": 61,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "合成前置事项30"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [
+        "完成预算登记",
+        "保存登记回执"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PAIR-CAREER-001",
+      "version_id": "VER-CAREER-PAIRS",
+      "title": "审批差异候选",
+      "text": "【合成差异条款】设备采购事项01仅适用研发部的经办专员，先由合规负责人、再由研发部负责人审批。",
+      "source_id": "DOC-CAREER-PAIRS",
+      "location": {
+        "line_start": 3,
+        "line_end": 3,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "设备采购事项01"
+      ],
+      "approval_roles": [
+        "合规负责人",
+        "研发部负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "合规负责人"
+        },
+        {
+          "order": 2,
+          "role": "研发部负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PAIR-CAREER-004",
+      "version_id": "VER-CAREER-PAIRS",
+      "title": "审批差异候选",
+      "text": "【合成差异条款】场地租用事项04仅适用采购部的经办专员，先由合规负责人、再由采购部负责人审批。",
+      "source_id": "DOC-CAREER-PAIRS",
+      "location": {
+        "line_start": 5,
+        "line_end": 5,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "场地租用事项04"
+      ],
+      "approval_roles": [
+        "合规负责人",
+        "采购部负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "合规负责人"
+        },
+        {
+          "order": 2,
+          "role": "采购部负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "compliance"
+      ],
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PAIR-CAREER-007",
+      "version_id": "VER-CAREER-PAIRS",
+      "title": "审批差异候选",
+      "text": "【合成差异条款】设备采购事项07仅适用财务部的经办专员，先由合规负责人、再由财务部负责人审批。",
+      "source_id": "DOC-CAREER-PAIRS",
+      "location": {
+        "line_start": 7,
+        "line_end": 7,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "设备采购事项07"
+      ],
+      "approval_roles": [
+        "合规负责人",
+        "财务部负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "合规负责人"
+        },
+        {
+          "order": 2,
+          "role": "财务部负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PAIR-CAREER-010",
+      "version_id": "VER-CAREER-PAIRS",
+      "title": "审批差异候选",
+      "text": "【合成差异条款】场地租用事项10仅适用运营部的经办专员，先由合规负责人、再由运营部负责人审批。",
+      "source_id": "DOC-CAREER-PAIRS",
+      "location": {
+        "line_start": 9,
+        "line_end": 9,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "场地租用事项10"
+      ],
+      "approval_roles": [
+        "合规负责人",
+        "运营部负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "合规负责人"
+        },
+        {
+          "order": 2,
+          "role": "运营部负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PAIR-CAREER-013",
+      "version_id": "VER-CAREER-PAIRS",
+      "title": "审批差异候选",
+      "text": "【合成差异条款】设备采购事项13仅适用行政部的经办专员，先由合规负责人、再由行政部负责人审批。",
+      "source_id": "DOC-CAREER-PAIRS",
+      "location": {
+        "line_start": 11,
+        "line_end": 11,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "设备采购事项13"
+      ],
+      "approval_roles": [
+        "合规负责人",
+        "行政部负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "合规负责人"
+        },
+        {
+          "order": 2,
+          "role": "行政部负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PAIR-CAREER-016",
+      "version_id": "VER-CAREER-PAIRS",
+      "title": "审批差异候选",
+      "text": "【合成差异条款】场地租用事项16仅适用研发部的经办专员，先由合规负责人、再由研发部负责人审批。",
+      "source_id": "DOC-CAREER-PAIRS",
+      "location": {
+        "line_start": 13,
+        "line_end": 13,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "场地租用事项16"
+      ],
+      "approval_roles": [
+        "合规负责人",
+        "研发部负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "合规负责人"
+        },
+        {
+          "order": 2,
+          "role": "研发部负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PAIR-CAREER-019",
+      "version_id": "VER-CAREER-PAIRS",
+      "title": "审批差异候选",
+      "text": "【合成差异条款】设备采购事项19仅适用采购部的经办专员，先由合规负责人、再由采购部负责人审批。",
+      "source_id": "DOC-CAREER-PAIRS",
+      "location": {
+        "line_start": 15,
+        "line_end": 15,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "设备采购事项19"
+      ],
+      "approval_roles": [
+        "合规负责人",
+        "采购部负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "合规负责人"
+        },
+        {
+          "order": 2,
+          "role": "采购部负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "compliance"
+      ],
+      "applicable_departments": [
+        "采购部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PAIR-CAREER-022",
+      "version_id": "VER-CAREER-PAIRS",
+      "title": "审批差异候选",
+      "text": "【合成差异条款】场地租用事项22仅适用财务部的经办专员，先由合规负责人、再由财务部负责人审批。",
+      "source_id": "DOC-CAREER-PAIRS",
+      "location": {
+        "line_start": 17,
+        "line_end": 17,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "场地租用事项22"
+      ],
+      "approval_roles": [
+        "合规负责人",
+        "财务部负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "合规负责人"
+        },
+        {
+          "order": 2,
+          "role": "财务部负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "财务部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PAIR-CAREER-025",
+      "version_id": "VER-CAREER-PAIRS",
+      "title": "审批差异候选",
+      "text": "【合成差异条款】设备采购事项25仅适用运营部的经办专员，先由合规负责人、再由运营部负责人审批。",
+      "source_id": "DOC-CAREER-PAIRS",
+      "location": {
+        "line_start": 19,
+        "line_end": 19,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "设备采购事项25"
+      ],
+      "approval_roles": [
+        "合规负责人",
+        "运营部负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "合规负责人"
+        },
+        {
+          "order": 2,
+          "role": "运营部负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "运营部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "CLAUSE-PAIR-CAREER-028",
+      "version_id": "VER-CAREER-PAIRS",
+      "title": "审批差异候选",
+      "text": "【合成差异条款】场地租用事项28仅适用行政部的经办专员，先由合规负责人、再由行政部负责人审批。",
+      "source_id": "DOC-CAREER-PAIRS",
+      "location": {
+        "line_start": 21,
+        "line_end": 21,
+        "page": null,
+        "paragraph": null,
+        "table": null,
+        "row": null
+      },
+      "applies_to": [
+        "场地租用事项28"
+      ],
+      "approval_roles": [
+        "合规负责人",
+        "行政部负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "合规负责人"
+        },
+        {
+          "order": 2,
+          "role": "行政部负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "行政部"
+      ],
+      "applicable_business_roles": [
+        "经办专员"
+      ],
+      "exception_rules": [],
+      "dependencies": []
+    }
+  ]
+}

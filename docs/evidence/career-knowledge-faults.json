@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "checks": {
+    "fact_outbox_atomic_rollback": true,
+    "http_release_commits_fact_before_projection": true,
+    "pending_projection_blocks_answer": true,
+    "actual_graph_transaction_rollback": true,
+    "graph_commit_ack_loss_retryable": true,
+    "idempotent_graph_receipt_recovered": true,
+    "real_model_uses_committed_evidence": true,
+    "synthetic_projection_drift_never_answered": true,
+    "snapshot_rebuild_repairs_synthetic_drift": true,
+    "withdrawal_immediately_closes_query_visibility": true,
+    "late_old_projection_cannot_replace_new": true,
+    "withdrawn_clause_not_returned_after_sync": true,
+    "late_resume_keeps_original_receipt_no_reactivation": true,
+    "ordinary_role_cannot_control_projection": true
+  },
+  "job_id": "7fa53eb4d11041a9a5c1bd326e18eb60dcbe612804694f5ef75e66f48e5a7914",
+  "package_id": "14acc9f8ea41864b4c486d12f1e6d4f5d756fc1f3098034e00ed6458045693a3",
+  "clause_id": "CLAUSE-UPLOAD-ee07eba14978f84e-001",
+  "starting_revision": 3,
+  "final_revision": 5,
+  "scope": "actual PostgreSQL and Neo4j transactions; actual HTTP/two scripted admin identities/real model; explicit known synthetic fault fixture; not independent business review"
+}

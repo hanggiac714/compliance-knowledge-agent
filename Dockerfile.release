@@ -1,0 +1,4 @@
+ARG BASE_IMAGE=compliance-agent:career-plan2-v1
+FROM ${BASE_IMAGE}
+ARG RELEASE_MANIFEST=manifest.json
+COPY ${RELEASE_MANIFEST} /app/release.json

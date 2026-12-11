@@ -1,0 +1,3529 @@
+{
+  "at": "2026-11-21T03:50:07.221009+00:00",
+  "total": 20,
+  "processed": 20,
+  "completed": 18,
+  "rows": [
+    {
+      "id": "CAREER-001",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "研发部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "1000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "研发部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须研发部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-001"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "研发部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "1000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "研发部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-001"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "研发部负责人",
+            "quote": "先由研发部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "先由研发部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "threshold",
+            "value": "1000元",
+            "quote": "金额超过1000元"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "研发部负责人",
+              "quote": "先由研发部负责人、再由合规负责人审批"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "先由研发部负责人、再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gt",
+            "value": "1000",
+            "currency": "CNY",
+            "quote": "金额超过1000元"
+          },
+          "applicable_departments": [
+            {
+              "value": "研发部",
+              "quote": "仅适用于研发部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "仅适用于研发部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须研发部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须研发部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-001",
+              "quote": "关联前置条款为CLAUSE-PRE-001"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "cd03b9d85c2843718a075328cff3e81f",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 10627.361,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 495,
+            "completion_tokens": 2078,
+            "total_tokens": 2573
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-002",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "财务部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "2000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "财务部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须财务部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-002"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "财务部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "2000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "财务部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-002"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "财务部负责人",
+            "quote": "先由财务部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "先由财务部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "须提交申请表和预算清单"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "须提交申请表和预算清单"
+          },
+          {
+            "kind": "threshold",
+            "value": "2000元",
+            "quote": "金额不低于2000元时"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须财务部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须财务部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "CLAUSE-PRE-002",
+            "quote": "关联前置条款为CLAUSE-PRE-002"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "财务部负责人",
+              "quote": "先由财务部负责人、再由合规负责人审批"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "先由财务部负责人、再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gte",
+            "value": "2000",
+            "currency": "CNY",
+            "quote": "金额不低于2000元"
+          },
+          "applicable_departments": [
+            {
+              "value": "财务部",
+              "quote": "仅适用于财务部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "仅适用于财务部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须财务部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须财务部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-002",
+              "quote": "关联前置条款为CLAUSE-PRE-002"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "3fd794359da0435ba3cdeb3edafd065f",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 18416.64,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 495,
+            "completion_tokens": 3555,
+            "total_tokens": 4050
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-003",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "行政部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "3000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "行政部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须行政部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-003"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "行政部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "3000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "行政部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须行政部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-003"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "须提交申请表和预算清单"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "须提交申请表和预算清单"
+          },
+          {
+            "kind": "role",
+            "value": "行政部负责人",
+            "quote": "先由行政部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "先由行政部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "threshold",
+            "value": "3000",
+            "quote": "金额超过3000元"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须行政部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须行政部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "仅适用于行政部的经办专员",
+            "quote": "差旅申请事项03仅适用于行政部的经办专员；"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "行政部负责人",
+              "quote": "先由行政部负责人、再由合规负责人审批"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "先由行政部负责人、再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gt",
+            "value": "3000",
+            "currency": "CNY",
+            "quote": "金额超过3000元"
+          },
+          "applicable_departments": [
+            {
+              "value": "行政部",
+              "quote": "仅适用于行政部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "仅适用于行政部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须行政部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须行政部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-003",
+              "quote": "关联前置条款为CLAUSE-PRE-003"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "b576bcb1f82e45e6852d7ab68b7d1ee2",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 15574.533,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 496,
+            "completion_tokens": 3326,
+            "total_tokens": 3822
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-004",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "采购部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "4000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "采购部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对， 但仍须采购部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-004"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "采购部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "4000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "采购部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-004"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "采购部负责人",
+            "quote": "先由采购部负责人、再由合规负责人审批。"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "先由采购部负责人、再由合规负责人审批。"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "threshold",
+            "value": "金额不低于4000元时",
+            "quote": "金额不低于4000元时"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对， 但仍须采购部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对， 但仍须采购部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "CLAUSE-PRE-004",
+            "quote": "关联前置条款为CLAUSE-PRE-004。"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "采购部负责人",
+              "quote": "先由采购部负责人、再由合规负责人审批。"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "先由采购部负责人、再由合规负责人审批。"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gte",
+            "value": "4000",
+            "currency": "CNY",
+            "quote": "金额不低于4000元时"
+          },
+          "applicable_departments": [
+            {
+              "value": "采购部",
+              "quote": "采购部"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "采购部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对， 但仍须采购部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对， 但仍须采购部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-004",
+              "quote": "关联前置条款为CLAUSE-PRE-004。"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效。"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "71ac9c74382340a7afcc41cce60f2316",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 11526.747,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 499,
+            "completion_tokens": 2405,
+            "total_tokens": 2904
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [
+        "pdf_layout_and_tables_require_manual_review"
+      ],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-005",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "运营部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "5000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "运营部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须运营部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-005"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "运营部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "5000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "运营部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-005"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "运营部负责人",
+            "quote": "先由运营部负责人"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "再由合规负责人审批"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "申请表"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "预算清单"
+          },
+          {
+            "kind": "threshold",
+            "value": "5000元",
+            "quote": "金额超过5000元"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须运营部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须运营部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "CLAUSE-PRE-005",
+            "quote": "关联前置条款为CLAUSE-PRE-005。"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "运营部负责人",
+              "quote": "先由运营部负责人"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gt",
+            "value": "5000",
+            "currency": "CNY",
+            "quote": "金额超过5000元"
+          },
+          "applicable_departments": [
+            {
+              "value": "运营部",
+              "quote": "运营部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "运营部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须运营部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须运营部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-005",
+              "quote": "关联前置条款为CLAUSE-PRE-005。"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "9f4f044e3b114bd7954cefb5221ee178",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 11929.527,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 496,
+            "completion_tokens": 2317,
+            "total_tokens": 2813
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-006",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "研发部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "6000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "研发部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须研发部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-006"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "研发部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "6000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "研发部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-006"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "申请表"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "预算清单"
+          },
+          {
+            "kind": "threshold",
+            "value": "金额不低于6000元",
+            "quote": "金额不低于6000元"
+          },
+          {
+            "kind": "role",
+            "value": "研发部负责人",
+            "quote": "研发部负责人"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "合规负责人"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须研发部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须研发部负责人审批。"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "研发部负责人",
+              "quote": "先由研发部负责人"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gte",
+            "value": "6000",
+            "currency": "CNY",
+            "quote": "金额不低于6000元"
+          },
+          "applicable_departments": [
+            {
+              "value": "研发部",
+              "quote": "研发部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "研发部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须研发部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须研发部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-006",
+              "quote": "CLAUSE-PRE-006"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "d3a310831845451a8b8a898be1b8b491",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 19008.074,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 497,
+            "completion_tokens": 3642,
+            "total_tokens": 4139
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-007",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "财务部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "7000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "财务部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须财务部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-007"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "财务部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "7000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "财务部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-007"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "财务部负责人",
+            "quote": "先由财务部负责人"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "再由合规负责人审批"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "申请表"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "预算清单"
+          },
+          {
+            "kind": "threshold",
+            "value": "超过7000元",
+            "quote": "金额超过7000元"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须财务部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须财务部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "CLAUSE-PRE-007",
+            "quote": "关联前置条款为CLAUSE-PRE-007。"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "财务部负责人",
+              "quote": "先由财务部负责人"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gt",
+            "value": "7000",
+            "currency": "CNY",
+            "quote": "金额超过7000元"
+          },
+          "applicable_departments": [
+            {
+              "value": "财务部",
+              "quote": "财务部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "财务部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须财务部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须财务部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-007",
+              "quote": "关联前置条款为CLAUSE-PRE-007。"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效。"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "4b7b2e5bd7b94d3598ff83fe220436d6",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 11117.846,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 501,
+            "completion_tokens": 2253,
+            "total_tokens": 2754
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [
+        "table_cells_preserved_requires_manual_semantic_review"
+      ],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-008",
+      "completed": false,
+      "error_type": "ModelOutputError",
+      "matched": {
+        "approval_roles": false,
+        "required_materials": false,
+        "amount_condition": false,
+        "applicable_departments": false,
+        "applicable_business_roles": false,
+        "effective_from": false,
+        "exceptions": false,
+        "dependencies": false
+      },
+      "execution": {
+        "execution_id": "0605061b360c410d808a9b2ed9c12ca5",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 20920.091,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 498,
+            "completion_tokens": 4000,
+            "total_tokens": 4498
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      }
+    },
+    {
+      "id": "CAREER-009",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "采购部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "9000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "采购部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须采购部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-009"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "采购部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "9000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "采购部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-009"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "采购部负责人",
+            "quote": "先由采购部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "先由采购部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "threshold",
+            "value": "9000元",
+            "quote": "金额超过9000元"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "须提交申请表和预算清单"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "须提交申请表和预算清单"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须采购部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须采购部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "CLAUSE-PRE-009",
+            "quote": "关联前置条款为CLAUSE-PRE-009"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "采购部负责人",
+              "quote": "先由采购部负责人、再由合规负责人审批"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "先由采购部负责人、再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gt",
+            "value": "9000",
+            "currency": "CNY",
+            "quote": "金额超过9000元"
+          },
+          "applicable_departments": [
+            {
+              "value": "采购部",
+              "quote": "仅适用于采购部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "仅适用于采购部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须采购部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须采购部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-009",
+              "quote": "关联前置条款为CLAUSE-PRE-009"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "2b36d1010b6542e19841c2e0e2968d2c",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 14014.145,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 496,
+            "completion_tokens": 2676,
+            "total_tokens": 3172
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-010",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "运营部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "10000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "运营部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须运营部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-010"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "运营部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "10000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "运营部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-010"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "运营部负责人",
+            "quote": "先由运营部负责人"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "再由合规负责人审批"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "申请表"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "预算清单"
+          },
+          {
+            "kind": "threshold",
+            "value": "不低于10000元",
+            "quote": "金额不低于10000元"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须运营部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须运营部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "CLAUSE-PRE-010",
+            "quote": "关联前置条款为CLAUSE-PRE-010"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "运营部负责人",
+              "quote": "先由运营部负责人"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gte",
+            "value": "10000",
+            "currency": "CNY",
+            "quote": "金额不低于10000元"
+          },
+          "applicable_departments": [
+            {
+              "value": "运营部",
+              "quote": "运营部"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "运营部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须运营部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须运营部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-010",
+              "quote": "关联前置条款为CLAUSE-PRE-010"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "9a1fea922c9a4a66b50b6c3ff2903a50",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 10599.679,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 496,
+            "completion_tokens": 2153,
+            "total_tokens": 2649
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-011",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "研发部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "11000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "研发部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须研发部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-011"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "研发部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "11000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "研发部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须研发部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-011"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "研发部负责人",
+            "quote": "先由研发部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "先由研发部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "threshold",
+            "value": "金额超过11000元",
+            "quote": "金额超过11000元时"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须研发部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须研发部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "关联前置条款为CLAUSE-PRE-011",
+            "quote": "关联前置条款为CLAUSE-PRE-011。"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "研发部负责人",
+              "quote": "先由研发部负责人、再由合规负责人审批"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "先由研发部负责人、再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gt",
+            "value": "11000",
+            "currency": "CNY",
+            "quote": "金额超过11000元"
+          },
+          "applicable_departments": [
+            {
+              "value": "研发部",
+              "quote": "仅适用于研发部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "仅适用于研发部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须研发部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须研发部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-011",
+              "quote": "关联前置条款为CLAUSE-PRE-011。"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "0c79c9d5ea124699ae480a89c5484f58",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 7996.102,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 496,
+            "completion_tokens": 1670,
+            "total_tokens": 2166
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-012",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "财务部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "12000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "财务部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对， 但仍须财务部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-012"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "财务部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "12000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "财务部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-012"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "财务部负责人",
+            "quote": "先由财务部负责人"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "再由合规负责人审批"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "threshold",
+            "value": "12000元",
+            "quote": "金额不低于12000元时"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对， 但仍须财务部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对， 但仍须财务部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "CLAUSE-PRE-012",
+            "quote": "关联前置条款为CLAUSE-PRE-012。"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "财务部负责人",
+              "quote": "先由财务部负责人"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gte",
+            "value": "12000",
+            "currency": "CNY",
+            "quote": "金额不低于12000元时"
+          },
+          "applicable_departments": [
+            {
+              "value": "财务部",
+              "quote": "仅适用于财务部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "仅适用于财务部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对， 但仍须财务部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对， 但仍须财务部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-012",
+              "quote": "关联前置条款为CLAUSE-PRE-012。"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "aaff6963afcd4905b526602d5b0cdef9",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 19503.184,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 500,
+            "completion_tokens": 3866,
+            "total_tokens": 4366
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [
+        "pdf_layout_and_tables_require_manual_review"
+      ],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-013",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "行政部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "13000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "行政部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须行政部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-013"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "行政部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "13000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "行政部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须行政部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-013"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "行政部负责人",
+            "quote": "先由行政部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "先由行政部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "threshold",
+            "value": "超过13000元",
+            "quote": "金额超过13000元时"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须行政部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须行政部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "CLAUSE-PRE-013",
+            "quote": "关联前置条款为CLAUSE-PRE-013"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "行政部负责人",
+              "quote": "先由行政部负责人、再由合规负责人审批"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "先由行政部负责人、再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gt",
+            "value": "13000",
+            "currency": "CNY",
+            "quote": "金额超过13000元"
+          },
+          "applicable_departments": [
+            {
+              "value": "行政部",
+              "quote": "行政部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "行政部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须行政部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须行政部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-013",
+              "quote": "关联前置条款为CLAUSE-PRE-013"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "a1af636ef27448238891fbc50bd54c3b",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 11107.819,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 495,
+            "completion_tokens": 2272,
+            "total_tokens": 2767
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-014",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "采购部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "14000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "采购部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须采购部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-014"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "采购部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "14000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "采购部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-014"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "采购部负责人",
+            "quote": "先由采购部负责人"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "再由合规负责人审批"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "申请表"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "预算清单"
+          },
+          {
+            "kind": "threshold",
+            "value": "金额不低于14000元时",
+            "quote": "金额不低于14000元时"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须采购部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须采购部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "关联前置条款为CLAUSE-PRE-014",
+            "quote": "关联前置条款为CLAUSE-PRE-014"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "采购部负责人",
+              "quote": "先由采购部负责人"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gte",
+            "value": "14000",
+            "currency": "CNY",
+            "quote": "金额不低于14000元时"
+          },
+          "applicable_departments": [
+            {
+              "value": "采购部",
+              "quote": "采购部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "采购部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须采购部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须采购部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-014",
+              "quote": "关联前置条款为CLAUSE-PRE-014"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "1166661bdd0d4c1d9eb5ab671679ef86",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 17937.644,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 495,
+            "completion_tokens": 3446,
+            "total_tokens": 3941
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-015",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "运营部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "15000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "运营部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须运营部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-015"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "运营部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "15000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "运营部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-015"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "运营部负责人",
+            "quote": "先由运营部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "再由合规负责人审批"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "threshold",
+            "value": "金额超过15000元",
+            "quote": "金额超过15000元"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须运营部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须运营部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "CLAUSE-PRE-015",
+            "quote": "关联前置条款为CLAUSE-PRE-015。"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "运营部负责人",
+              "quote": "先由运营部负责人、再由合规负责人审批"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gt",
+            "value": "15000",
+            "currency": "CNY",
+            "quote": "金额超过15000元"
+          },
+          "applicable_departments": [
+            {
+              "value": "运营部",
+              "quote": "仅适用于运营部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "仅适用于运营部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须运营部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须运营部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-015",
+              "quote": "关联前置条款为CLAUSE-PRE-015。"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "e158dc56f61d4422b50e75593a719eab",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 14818.041,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 496,
+            "completion_tokens": 2991,
+            "total_tokens": 3487
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-016",
+      "completed": false,
+      "error_type": "ModelOutputError",
+      "matched": {
+        "approval_roles": false,
+        "required_materials": false,
+        "amount_condition": false,
+        "applicable_departments": false,
+        "applicable_business_roles": false,
+        "effective_from": false,
+        "exceptions": false,
+        "dependencies": false
+      },
+      "execution": {
+        "execution_id": "b2b78cdecea8457faf98901654270164",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 21478.133,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 499,
+            "completion_tokens": 4000,
+            "total_tokens": 4499
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      }
+    },
+    {
+      "id": "CAREER-017",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "财务部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "17000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "财务部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须财务部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-017"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "财务部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "17000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "财务部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须财务部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-017"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "财务部负责人",
+            "quote": "先由财务部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "先由财务部负责人、再由合规负责人审批"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "threshold",
+            "value": "17000元",
+            "quote": "金额超过17000元时"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须财务部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须财务部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "CLAUSE-PRE-017",
+            "quote": "关联前置条款为CLAUSE-PRE-017。"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "财务部负责人",
+              "quote": "先由财务部负责人、再由合规负责人审批"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gt",
+            "value": "17000",
+            "currency": "CNY",
+            "quote": "金额超过17000元"
+          },
+          "applicable_departments": [
+            {
+              "value": "财务部",
+              "quote": "仅适用于财务部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "仅适用于财务部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须财务部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须财务部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-017",
+              "quote": "关联前置条款为CLAUSE-PRE-017。"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效。"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "4deb7642504741468e48c6d7342f519b",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 14280.103,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 496,
+            "completion_tokens": 2888,
+            "total_tokens": 3384
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-018",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "行政部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "18000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "行政部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须行政部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-018"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "行政部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "18000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "行政部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须行政部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-018"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "行政部负责人",
+            "quote": "先由行政部负责人"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "再由合规负责人审批"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "threshold",
+            "value": "不低于18000元",
+            "quote": "金额不低于18000元时"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须行政部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须行政部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "CLAUSE-PRE-018",
+            "quote": "关联前置条款为CLAUSE-PRE-018。"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "行政部负责人",
+              "quote": "先由行政部负责人"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gte",
+            "value": "18000",
+            "currency": "CNY",
+            "quote": "金额不低于18000元时"
+          },
+          "applicable_departments": [
+            {
+              "value": "行政部",
+              "quote": "行政部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "行政部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须行政部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须行政部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-018",
+              "quote": "关联前置条款为CLAUSE-PRE-018。"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "57f8c747c873429fb3ff0b012a4a7faf",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 7265.21,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 497,
+            "completion_tokens": 1342,
+            "total_tokens": 1839
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-019",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "采购部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "19000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "采购部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须采购部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-019"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "采购部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gt",
+          "value": "19000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "采购部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须采购部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-019"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "采购部负责人",
+            "quote": "先由采购部负责人"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "再由合规负责人审批"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "须提交申请表和预算清单。"
+          },
+          {
+            "kind": "threshold",
+            "value": "19000元",
+            "quote": "金额超过19000元时"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对，但仍须采购部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对，但仍须采购部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "CLAUSE-PRE-019",
+            "quote": "关联前置条款为CLAUSE-PRE-019。"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "采购部负责人",
+              "quote": "先由采购部负责人"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gt",
+            "value": "19000",
+            "currency": "CNY",
+            "quote": "金额超过19000元时"
+          },
+          "applicable_departments": [
+            {
+              "value": "采购部",
+              "quote": "仅适用于采购部的经办专员"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "仅适用于采购部的经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对，但仍须采购部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对，但仍须采购部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-019",
+              "quote": "关联前置条款为CLAUSE-PRE-019。"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "11de8c68caff4bbea7ff0e67eff90039",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 16163.79,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 501,
+            "completion_tokens": 3196,
+            "total_tokens": 3697
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [
+        "table_cells_preserved_requires_manual_semantic_review"
+      ],
+      "human_review": "not_performed"
+    },
+    {
+      "id": "CAREER-020",
+      "completed": true,
+      "quote_check": "pending_review",
+      "errors": [],
+      "actual": {
+        "approval_roles": [
+          "运营部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "20000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "运营部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对， 但仍须运营部负责人审批。"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-020"
+        ]
+      },
+      "expected": {
+        "approval_roles": [
+          "运营部负责人",
+          "合规负责人"
+        ],
+        "required_materials": [
+          "申请表",
+          "预算清单"
+        ],
+        "amount_condition": {
+          "operator": "gte",
+          "value": "20000",
+          "currency": "CNY"
+        },
+        "applicable_departments": [
+          "运营部"
+        ],
+        "applicable_business_roles": [
+          "经办专员"
+        ],
+        "effective_from": "2026-01-01",
+        "exceptions": [
+          "采用标准模板时可简化材料核对，但仍须运营部负责人审批"
+        ],
+        "dependencies": [
+          "CLAUSE-PRE-020"
+        ]
+      },
+      "matched": {
+        "approval_roles": true,
+        "required_materials": true,
+        "amount_condition": true,
+        "applicable_departments": true,
+        "applicable_business_roles": true,
+        "effective_from": true,
+        "exceptions": true,
+        "dependencies": true
+      },
+      "payload": {
+        "facts": [
+          {
+            "kind": "role",
+            "value": "运营部负责人",
+            "quote": "运营部负责人"
+          },
+          {
+            "kind": "role",
+            "value": "合规负责人",
+            "quote": "合规负责人"
+          },
+          {
+            "kind": "material",
+            "value": "申请表",
+            "quote": "申请表"
+          },
+          {
+            "kind": "material",
+            "value": "预算清单",
+            "quote": "预算清单"
+          },
+          {
+            "kind": "threshold",
+            "value": "金额不低于20000元",
+            "quote": "金额不低于20000元"
+          },
+          {
+            "kind": "exception",
+            "value": "采用标准模板时可简化材料核对， 但仍须运营部负责人审批。",
+            "quote": "采用标准模板时可简化材料核对， 但仍须运营部负责人审批。"
+          },
+          {
+            "kind": "precondition",
+            "value": "关联前置条款为CLAUSE-PRE-020",
+            "quote": "关联前置条款为CLAUSE-PRE-020"
+          }
+        ],
+        "fields": {
+          "approval_steps": [
+            {
+              "order": 1,
+              "role": "运营部负责人",
+              "quote": "先由运营部负责人"
+            },
+            {
+              "order": 2,
+              "role": "合规负责人",
+              "quote": "再由合规负责人审批"
+            }
+          ],
+          "amount_condition": {
+            "operator": "gte",
+            "value": "20000",
+            "currency": "CNY",
+            "quote": "金额不低于20000元"
+          },
+          "applicable_departments": [
+            {
+              "value": "运营部",
+              "quote": "运营部"
+            }
+          ],
+          "applicable_business_roles": [
+            {
+              "value": "经办专员",
+              "quote": "经办专员"
+            }
+          ],
+          "exceptions": [
+            {
+              "value": "采用标准模板时可简化材料核对， 但仍须运营部负责人审批。",
+              "quote": "采用标准模板时可简化材料核对， 但仍须运营部负责人审批。"
+            }
+          ],
+          "dependencies": [
+            {
+              "value": "CLAUSE-PRE-020",
+              "quote": "CLAUSE-PRE-020"
+            }
+          ],
+          "effective_from": {
+            "value": "2026-01-01",
+            "quote": "2026-01-01生效"
+          }
+        }
+      },
+      "execution": {
+        "execution_id": "ce4c15bece1b4ff5a73f67f73154bdff",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0,
+          "evidence_bytes": 0,
+          "retries": 0
+        },
+        "limits": {
+          "model_calls": 3,
+          "tool_calls": 48,
+          "evidence_bytes": 65536,
+          "retries": 2,
+          "seconds": 90
+        },
+        "duration_ms": 18270.31,
+        "nodes": [],
+        "model_usage": [
+          {
+            "status": "reported",
+            "prompt_tokens": 498,
+            "completion_tokens": 3732,
+            "total_tokens": 4230
+          }
+        ],
+        "cost_status": "unknown_not_priced",
+        "failure": null
+      },
+      "warnings": [
+        "pdf_layout_and_tables_require_manual_review"
+      ],
+      "human_review": "not_performed"
+    }
+  ],
+  "field_exact_match": {
+    "approval_roles": {
+      "matched": 18,
+      "total": 20
+    },
+    "required_materials": {
+      "matched": 18,
+      "total": 20
+    },
+    "amount_condition": {
+      "matched": 18,
+      "total": 20
+    },
+    "applicable_departments": {
+      "matched": 18,
+      "total": 20
+    },
+    "applicable_business_roles": {
+      "matched": 18,
+      "total": 20
+    },
+    "effective_from": {
+      "matched": 18,
+      "total": 20
+    },
+    "exceptions": {
+      "matched": 18,
+      "total": 20
+    },
+    "dependencies": {
+      "matched": 18,
+      "total": 20
+    }
+  },
+  "label_origin": "developer-authored synthetic labels; author-known; exact matching, not independent semantic gold",
+  "normalization": "set-valued fields ignore whitespace and trailing sentence punctuation only; ordered roles and amount/date exact",
+  "source": "parsed file text, not prewritten labels",
+  "scope": "development field assessment; not holdout or production quality"
+}

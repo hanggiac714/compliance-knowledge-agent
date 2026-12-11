@@ -1,0 +1,21 @@
+# Plan2 candidate; Plan1 frozen image remains available independently.
+services:
+  import:
+    image: compliance-agent:career-plan2-v1
+  api:
+    image: compliance-agent:career-plan2-v1
+  ui:
+    image: compliance-agent:career-plan2-v1
+  worker:
+    extends:
+      file: compose.clean.yml
+      service: api
+    image: compliance-agent:career-plan2-v1
+    profiles: ['career-worker']
+    ports: !reset []
+    depends_on: !override
+      graph:
+        condition: service_healthy
+    command: [python, scripts/career_worker.py]
+    healthcheck:
+      disable: true

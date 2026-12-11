@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ADV-CHAIN-0",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-CHAIN-0.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "档案负责人"
+      },
+      {
+        "kind": "material",
+        "value": "归档清单0"
+      }
+    ]
+  },
+  {
+    "id": "ADV-CHAIN-1",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-CHAIN-1.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "档案负责人"
+      },
+      {
+        "kind": "material",
+        "value": "归档清单1"
+      }
+    ]
+  },
+  {
+    "id": "ADV-CHAIN-2",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-CHAIN-2.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "档案负责人"
+      },
+      {
+        "kind": "material",
+        "value": "归档清单2"
+      }
+    ]
+  },
+  {
+    "id": "ADV-CHAIN-3",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-CHAIN-3.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "档案负责人"
+      },
+      {
+        "kind": "material",
+        "value": "归档清单3"
+      }
+    ]
+  },
+  {
+    "id": "ADV-CHAIN-4",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-CHAIN-4.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "档案负责人"
+      },
+      {
+        "kind": "material",
+        "value": "归档清单4"
+      }
+    ]
+  },
+  {
+    "id": "ADV-CHAIN-5",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-CHAIN-5.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "档案负责人"
+      },
+      {
+        "kind": "material",
+        "value": "归档清单5"
+      }
+    ]
+  },
+  {
+    "id": "ADV-CHAIN-6",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-CHAIN-6.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "档案负责人"
+      },
+      {
+        "kind": "material",
+        "value": "归档清单6"
+      }
+    ]
+  },
+  {
+    "id": "ADV-BRANCH",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-BRANCH.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "复核负责人"
+      },
+      {
+        "kind": "material",
+        "value": "复核表"
+      }
+    ]
+  },
+  {
+    "id": "ADV-CYCLE-A",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-CYCLE-A.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "甲岗"
+      },
+      {
+        "kind": "material",
+        "value": "甲表"
+      }
+    ]
+  },
+  {
+    "id": "ADV-CYCLE-B",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-CYCLE-B.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "乙岗"
+      },
+      {
+        "kind": "material",
+        "value": "乙表"
+      }
+    ]
+  },
+  {
+    "id": "ADV-SECRET",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-SECRET.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "合规负责人"
+      },
+      {
+        "kind": "material",
+        "value": "受限表"
+      }
+    ]
+  },
+  {
+    "id": "ADV-SECRET-CHILD",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-SECRET-CHILD.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "业务负责人"
+      },
+      {
+        "kind": "material",
+        "value": "公开表"
+      }
+    ]
+  },
+  {
+    "id": "ADV-CONFLICT-A",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-CONFLICT-A.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "部门负责人"
+      },
+      {
+        "kind": "role",
+        "value": "财务负责人"
+      },
+      {
+        "kind": "material",
+        "value": "处置申请"
+      }
+    ]
+  },
+  {
+    "id": "ADV-CONFLICT-B",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-CONFLICT-B.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "财务负责人"
+      },
+      {
+        "kind": "role",
+        "value": "部门负责人"
+      },
+      {
+        "kind": "material",
+        "value": "处置清单"
+      }
+    ]
+  },
+  {
+    "id": "ADV-COMPLEMENT-A",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-COMPLEMENT-A.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "行政负责人"
+      },
+      {
+        "kind": "material",
+        "value": "租用申请"
+      }
+    ]
+  },
+  {
+    "id": "ADV-COMPLEMENT-B",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-COMPLEMENT-B.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "行政负责人"
+      },
+      {
+        "kind": "material",
+        "value": "场地清单"
+      }
+    ]
+  },
+  {
+    "id": "ADV-AMOUNT-A",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-AMOUNT-A.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "行政负责人"
+      },
+      {
+        "kind": "material",
+        "value": "申领单"
+      }
+    ]
+  },
+  {
+    "id": "ADV-AMOUNT-B",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-AMOUNT-B.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "财务负责人"
+      },
+      {
+        "kind": "material",
+        "value": "审批单"
+      }
+    ]
+  },
+  {
+    "id": "ADV-SCOPE-A",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-SCOPE-A.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "研发负责人"
+      },
+      {
+        "kind": "material",
+        "value": "研发报名表"
+      }
+    ]
+  },
+  {
+    "id": "ADV-SCOPE-B",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-SCOPE-B.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "销售负责人"
+      },
+      {
+        "kind": "material",
+        "value": "销售报名表"
+      }
+    ]
+  },
+  {
+    "id": "ADV-VERSION-OLD",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-VERSION-OLD.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "行政负责人"
+      },
+      {
+        "kind": "material",
+        "value": "旧借用表"
+      }
+    ]
+  },
+  {
+    "id": "ADV-VERSION-NEW",
+    "source_uri": "data/policies/raw/advanced-v1/ADV-VERSION-NEW.md",
+    "expected": [
+      {
+        "kind": "role",
+        "value": "行政负责人"
+      },
+      {
+        "kind": "role",
+        "value": "法务负责人"
+      },
+      {
+        "kind": "material",
+        "value": "新借用表"
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "version": "career-plan1-pre-freeze-v1",
+  "label_origin": "author-known synthetic; not independent human gold",
+  "primary_run": {
+    "backend": "neo4j",
+    "planner": "model",
+    "dev_tasks": 80,
+    "holdout_tasks": 40,
+    "split_unit": "document/matter families; templates correlated"
+  },
+  "acceptance": {
+    "task_pass_rate_min": 0.85,
+    "critical_field_exact_match_micro_min": 0.85,
+    "source_validity_on_returned_citations_min": 1.0,
+    "predefined_access_or_unconfirmed_publication_violations_max": 0
+  },
+  "failure_policy": "Keep transport, parsing, grounding and semantic failures in denominator. Do not silently retry holdout; preserve first exposure marker before first invocation.",
+  "field_normalization": "set-valued fields ignore whitespace and boundary sentence punctuation only; approval order, amount operator/value and date exact",
+  "baseline": "retrieval-only character-bigram paragraph top3; cannot compare its source recall with end-to-end answer accuracy",
+  "external_review": "not performed; future Plan2.09 requires real independent participation"
+}

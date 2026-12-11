@@ -1,0 +1,482 @@
+{
+  "documents": [
+    {
+      "id": "DOC-PROC-2026",
+      "name": "采购管理制度（2026版）",
+      "uri": "data/policies/raw/procurement.md",
+      "synthetic": true,
+      "sha256": "ce6330d104df43f731548a9a711207fd981f792c442f62c805ae5198e38bd13e"
+    },
+    {
+      "id": "DOC-PROC-2025",
+      "name": "采购管理制度（2025版）",
+      "uri": "data/policies/raw/procurement-2025.md",
+      "synthetic": true,
+      "sha256": "1c0e0be5c80ec2cf4839a784d911cfa5caef7a778de830fe09e6d80a12595608"
+    },
+    {
+      "id": "DOC-CONTRACT-2026",
+      "name": "合同管理制度（2026版）",
+      "uri": "data/policies/raw/contract.md",
+      "synthetic": true,
+      "sha256": "9b0f3f7f9d92030700e808eb5d24ec8584aca5cd7858c0702561ce3143fedf10"
+    },
+    {
+      "id": "DOC-EXPENSE-2026",
+      "name": "费用报销制度（2026版）",
+      "uri": "data/policies/raw/expense.md",
+      "synthetic": true,
+      "sha256": "e63f7fb5d41b7dce48c994ed01d3e44bae18fdf8814c804830e7e2793b430daa"
+    },
+    {
+      "id": "DOC-PAYMENT-2026",
+      "name": "付款管理制度（2026版）",
+      "uri": "data/policies/raw/payment.md",
+      "synthetic": true,
+      "sha256": "62187ff62b0a7b08d432ce5159898d23eec8815bfca5cf808f4c1b82fbbf67c6"
+    },
+    {
+      "id": "DOC-SUPPLIER-2026",
+      "name": "供应商准入制度（2026版）",
+      "uri": "data/policies/raw/supplier.md",
+      "synthetic": true,
+      "sha256": "ceae1ca533f26681f72a743389eaab20bd453f40353affe5f8b1039ac30da41b"
+    },
+    {
+      "id": "DOC-PROC_SCOPE-2026",
+      "name": "采购备案适用范围（2026版）",
+      "uri": "data/policies/raw/procurement-scope.md",
+      "synthetic": true,
+      "sha256": "3b2680b0bd097f19d979028d8cd18e782946343c1874d42361f004a6ae610270"
+    }
+  ],
+  "versions": [
+    {
+      "id": "VER-PROC-2026",
+      "policy_id": "POL-PROC",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-PROC-2025",
+      "policy_id": "POL-PROC",
+      "effective_from": "2025-01-01",
+      "effective_until": "2026-01-01",
+      "status": "superseded"
+    },
+    {
+      "id": "VER-CONTRACT-2026",
+      "policy_id": "POL-CONTRACT",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-EXPENSE-2026",
+      "policy_id": "POL-EXPENSE",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-PAYMENT-2026",
+      "policy_id": "POL-PAYMENT",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-SUPPLIER-2026",
+      "policy_id": "POL-SUPPLIER",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-PROC_SCOPE-2026",
+      "policy_id": "POL-PROC_SCOPE",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    }
+  ],
+  "clauses": [
+    {
+      "version_id": "VER-PROC-2026",
+      "source_id": "DOC-PROC-2026",
+      "location": {
+        "line_start": 7,
+        "line_end": 7
+      },
+      "id": "CLAUSE-PROC-001",
+      "title": "采购金额超过十万元的审批",
+      "text": "单笔采购金额超过100000元的，应由部门负责人、采购负责人和财务负责人依次审批；跳过审批属于超权限采购。",
+      "applies_to": [
+        "采购"
+      ],
+      "approval_roles": [
+        "部门负责人",
+        "采购负责人",
+        "财务负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "部门负责人"
+        },
+        {
+          "order": 2,
+          "role": "采购负责人"
+        },
+        {
+          "order": 3,
+          "role": "财务负责人"
+        }
+      ],
+      "required_materials": [],
+      "risks": [
+        "超权限采购"
+      ],
+      "exceptions": [],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "100000"
+      }
+    },
+    {
+      "version_id": "VER-PROC-2026",
+      "source_id": "DOC-PROC-2026",
+      "location": {
+        "line_start": 11,
+        "line_end": 11
+      },
+      "id": "CLAUSE-PROC-002",
+      "title": "采购申请材料",
+      "text": "采购申请应至少附采购申请单、供应商报价单和需求说明；缺少上述任一项属于材料不完整。",
+      "applies_to": [
+        "采购"
+      ],
+      "approval_roles": [],
+      "approval_steps": [],
+      "required_materials": [
+        "采购申请单",
+        "供应商报价单",
+        "需求说明"
+      ],
+      "risks": [
+        "材料不完整"
+      ],
+      "exceptions": []
+    },
+    {
+      "version_id": "VER-PROC-2026",
+      "source_id": "DOC-PROC-2026",
+      "location": {
+        "line_start": 15,
+        "line_end": 15
+      },
+      "id": "CLAUSE-PROC-003",
+      "title": "采购金额不超过十万元的审批",
+      "text": "单笔采购金额不超过100000元的，由部门负责人审批。",
+      "applies_to": [
+        "采购"
+      ],
+      "approval_roles": [
+        "部门负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "部门负责人"
+        }
+      ],
+      "required_materials": [],
+      "risks": [],
+      "exceptions": [],
+      "amount_condition": {
+        "operator": "lte",
+        "value": "100000"
+      }
+    },
+    {
+      "version_id": "VER-PROC-2025",
+      "source_id": "DOC-PROC-2025",
+      "location": {
+        "line_start": 7,
+        "line_end": 7
+      },
+      "id": "CLAUSE-PROC-2025-001",
+      "title": "采购金额超过八万元的审批",
+      "text": "单笔采购金额超过80000元的，应由部门负责人、采购负责人和财务负责人依次审批。",
+      "applies_to": [
+        "采购"
+      ],
+      "approval_roles": [
+        "部门负责人",
+        "采购负责人",
+        "财务负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "部门负责人"
+        },
+        {
+          "order": 2,
+          "role": "采购负责人"
+        },
+        {
+          "order": 3,
+          "role": "财务负责人"
+        }
+      ],
+      "required_materials": [],
+      "risks": [],
+      "exceptions": [],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "80000"
+      }
+    },
+    {
+      "version_id": "VER-CONTRACT-2026",
+      "source_id": "DOC-CONTRACT-2026",
+      "location": {
+        "line_start": 7,
+        "line_end": 7
+      },
+      "id": "CLAUSE-CONTRACT-001",
+      "title": "合同法务审核",
+      "text": "涉及对外权利义务的合同，应提交合同文本，在签署前必须由法务负责人进行法务审核；标准模板且未修改核心条款的合同可以适用简化审核。未经审核签约属于合规风险。",
+      "applies_to": [
+        "合同签署"
+      ],
+      "approval_roles": [
+        "法务负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "法务负责人"
+        }
+      ],
+      "required_materials": [
+        "合同文本"
+      ],
+      "risks": [
+        "未经审核签约"
+      ],
+      "exceptions": [
+        "标准模板且未修改核心条款"
+      ],
+      "exception_rules": [
+        {
+          "id": "CLAUSE-CONTRACT-001#standard-template",
+          "condition": "标准模板且未修改核心条款",
+          "all_of": [
+            "标准模板",
+            "未修改核心条款"
+          ],
+          "effect": "简化审核",
+          "quote": "标准模板且未修改核心条款的合同可以适用简化审核",
+          "retained_requirements": [
+            "法务审核"
+          ]
+        }
+      ]
+    },
+    {
+      "version_id": "VER-EXPENSE-2026",
+      "source_id": "DOC-EXPENSE-2026",
+      "location": {
+        "line_start": 7,
+        "line_end": 7
+      },
+      "id": "CLAUSE-EXPENSE-001",
+      "title": "费用报销凭证",
+      "text": "费用报销应提交费用报销单、发票或合规凭证，由部门负责人审批；凭证缺失时需补正。小额公共交通支出可按规定使用行程记录，但本样例未规定小额的金额上限，需人工确认。",
+      "applies_to": [
+        "费用报销"
+      ],
+      "approval_roles": [
+        "部门负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "部门负责人"
+        }
+      ],
+      "required_materials": [
+        "费用报销单",
+        "发票或合规凭证"
+      ],
+      "risks": [
+        "凭证缺失"
+      ],
+      "exceptions": [
+        "小额公共交通支出可按规定使用行程记录"
+      ],
+      "exception_rules": [
+        {
+          "id": "CLAUSE-EXPENSE-001#transport-record",
+          "condition": "小额公共交通支出可按规定使用行程记录",
+          "all_of": [
+            "小额公共交通支出"
+          ],
+          "effect": "使用行程记录",
+          "quote": "小额公共交通支出可按规定使用行程记录，但本样例未规定小额的金额上限，需人工确认",
+          "manual_confirmation": true,
+          "undefined_fields": [
+            "小额的金额上限"
+          ],
+          "retained_requirements": [
+            "由部门负责人审批"
+          ]
+        }
+      ]
+    },
+    {
+      "version_id": "VER-PAYMENT-2026",
+      "source_id": "DOC-PAYMENT-2026",
+      "location": {
+        "line_start": 7,
+        "line_end": 7
+      },
+      "id": "CLAUSE-PAYMENT-001",
+      "title": "付款前置条件",
+      "text": "采购付款前应提交合同文本、验收单、发票，完成合同审核、验收确认和发票校验，并由财务负责人审批；合同审核要求参见合同管理制度的合同法务审核条款。任一前置条件缺失即不满足付款条件，不得提交最终付款。",
+      "applies_to": [
+        "采购付款"
+      ],
+      "approval_roles": [
+        "财务负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "财务负责人"
+        }
+      ],
+      "required_materials": [
+        "合同文本",
+        "验收单",
+        "发票"
+      ],
+      "risks": [
+        "不满足付款条件"
+      ],
+      "exceptions": [],
+      "preconditions": [
+        "合同审核",
+        "验收确认",
+        "发票校验"
+      ],
+      "dependencies": [
+        "CLAUSE-CONTRACT-001"
+      ]
+    },
+    {
+      "version_id": "VER-SUPPLIER-2026",
+      "source_id": "DOC-SUPPLIER-2026",
+      "location": {
+        "line_start": 7,
+        "line_end": 7
+      },
+      "id": "CLAUSE-SUPPLIER-001",
+      "title": "供应商准入材料与审核",
+      "text": "供应商准入应提交营业执照、供应商准入申请表，由采购负责人、合规负责人依次审核。",
+      "applies_to": [
+        "供应商准入"
+      ],
+      "approval_roles": [
+        "采购负责人",
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "采购负责人"
+        },
+        {
+          "order": 2,
+          "role": "合规负责人"
+        }
+      ],
+      "required_materials": [
+        "营业执照",
+        "供应商准入申请表"
+      ],
+      "risks": [],
+      "exceptions": []
+    },
+    {
+      "version_id": "VER-SUPPLIER-2026",
+      "source_id": "DOC-SUPPLIER-2026",
+      "location": {
+        "line_start": 11,
+        "line_end": 11
+      },
+      "id": "CLAUSE-SUPPLIER-002",
+      "title": "供应商关联风险核查",
+      "text": "供应商准入需由合规负责人核查关联交易风险，提交关联关系声明；关联关系声明仅向合规人员开放。",
+      "applies_to": [
+        "供应商准入"
+      ],
+      "approval_roles": [
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "合规负责人"
+        }
+      ],
+      "required_materials": [
+        "关联关系声明"
+      ],
+      "risks": [
+        "关联交易风险"
+      ],
+      "exceptions": [],
+      "allowed_roles": [
+        "compliance"
+      ]
+    },
+    {
+      "version_id": "VER-PROC_SCOPE-2026",
+      "source_id": "DOC-PROC_SCOPE-2026",
+      "location": {
+        "line_start": 7,
+        "line_end": 7
+      },
+      "id": "CLAUSE-PROC-SCOPE-001",
+      "title": "总部采购备案",
+      "text": "采购备案仅适用于总部采购部的采购经办人岗位；应提交采购备案单，由采购负责人审核。其他部门或岗位不适用本条款。",
+      "applies_to": [
+        "采购备案"
+      ],
+      "approval_roles": [
+        "采购负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "采购负责人"
+        }
+      ],
+      "required_materials": [
+        "采购备案单"
+      ],
+      "risks": [],
+      "exceptions": [],
+      "applicable_departments": [
+        "总部采购部"
+      ],
+      "applicable_business_roles": [
+        "采购经办人"
+      ]
+    }
+  ]
+}

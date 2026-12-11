@@ -1,0 +1,12 @@
+* text=auto
+*.py text eol=lf
+*.sql text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+*.png binary
+*.pdf binary
+*.docx binary
+
+# Preserve archived fixture bytes used by provenance SHA-256 checks.
+data/** -text

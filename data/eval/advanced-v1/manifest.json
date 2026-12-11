@@ -1,0 +1,23 @@
+{
+  "version": "advanced-v1",
+  "label_origin": "developer-authored synthetic, author-known; no independent human gold",
+  "holdout_policy": "first execution after new source freeze; never tune on holdout",
+  "scope": "governance graph scenarios; separate extraction field evaluation and live QA",
+  "files": {
+    "dataset.json": "87ec0c7ae7cc9688063d8423a477bfaf33b3be2095901b742285088fc8d5d42a",
+    "dev.jsonl": "98617be447c8bd8ce712797f0623a24ccf530b1a294b6fa36af5b071e4d16458",
+    "extraction-labels.json": "c7e01178567c441a044543b6e2a2182f66c7ebd823482547ecb3319ee8fc34f0",
+    "holdout.jsonl": "7c649da100aba04b4368887207765648f66dad1e1a45331094095c72a0bfc0cd"
+  },
+  "counts": {
+    "documents": 22,
+    "clauses": 22,
+    "dev": 6,
+    "holdout": 8
+  },
+  "limitation": "Small correlated scenarios authored with the system. Holdout is an execution boundary, not blind external validation.",
+  "pre_final_freeze_revision": {
+    "reason": "Offline provenance gate rejected English operator labels; corrected synthetic source to Chinese amount phrases before any successful Neo4j import or holdout execution. Scenario labels unchanged.",
+    "previous_manifest": "reports/advanced-corpus-preimport-manifest.json"
+  }
+}

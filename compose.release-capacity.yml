@@ -1,0 +1,5 @@
+services:
+  api:
+    image: ${RELEASE_IMAGE:?Set immutable tested release image}
+    environment:
+      COMPLIANCE_PLANNER_MODE: model

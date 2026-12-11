@@ -1,0 +1,8 @@
+# Career alignment candidate; existing project volumes remain unchanged.
+services:
+  import:
+    image: compliance-agent:career-v1
+  api:
+    image: compliance-agent:career-v1
+  ui:
+    image: compliance-agent:career-v1

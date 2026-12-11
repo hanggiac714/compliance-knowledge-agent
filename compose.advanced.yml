@@ -1,0 +1,8 @@
+# Overlay for this project's existing independent stack; retains its named volumes.
+services:
+  import:
+    image: compliance-agent:advanced-v1
+  api:
+    image: compliance-agent:advanced-v1
+  ui:
+    image: compliance-agent:advanced-v1

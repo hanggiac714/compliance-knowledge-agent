@@ -1,0 +1,6 @@
+{"id": "dev-long", "kind": "impact", "seed": "ADV-CHAIN-0", "max_depth": 8, "expected": ["ADV-CHAIN-1", "ADV-CHAIN-2", "ADV-CHAIN-3", "ADV-CHAIN-4", "ADV-CHAIN-5", "ADV-CHAIN-6", "ADV-BRANCH"], "complete": true}
+{"id": "dev-cycle", "kind": "impact", "seed": "ADV-CYCLE-A", "max_depth": 8, "expected": ["ADV-CYCLE-B"], "complete": true}
+{"id": "dev-depth", "kind": "impact", "seed": "ADV-CHAIN-0", "max_depth": 2, "expected": ["ADV-CHAIN-1", "ADV-CHAIN-2"], "complete": false}
+{"id": "dev-hidden", "kind": "hidden", "seed": "ADV-SECRET", "role": "employee"}
+{"id": "dev-conflict", "kind": "conflict", "expected_pairs": [["ADV-CONFLICT-A", "ADV-CONFLICT-B"]]}
+{"id": "dev-version-old", "kind": "visible", "as_of": "2026-06-30", "present": ["ADV-VERSION-OLD"], "absent": ["ADV-VERSION-NEW"]}

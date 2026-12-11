@@ -1,0 +1,14 @@
+{
+  "scope": "Known synthetic release regression, never an unseen holdout",
+  "rules": {"quality_min": 1.0, "model_calls_max": 3, "total_tokens_max": 10000, "regression_ratio_max": 1.25},
+  "fixture": [
+    {"question": "容量事项000需要什么材料？", "evidence": ["CLAUSE-CAP-000"], "answer_contains": "材料000"},
+    {"question": "容量事项001需要什么材料？", "evidence": ["CLAUSE-CAP-001"], "answer_contains": "材料001"},
+    {"question": "容量事项002需要什么材料？", "evidence": ["CLAUSE-CAP-002"], "answer_contains": "材料002"}
+  ],
+  "primary": [
+    {"question": "采购金额10万元需要谁审批？", "evidence": ["CLAUSE-PROC-003"], "answer_contains": "部门负责人"},
+    {"question": "采购金额20万元需要谁审批？", "evidence": ["CLAUSE-PROC-001"], "answer_contains": "财务负责人"},
+    {"question": "采购需要什么材料？", "evidence": ["CLAUSE-PROC-002"], "answer_contains": "采购申请单"}
+  ]
+}

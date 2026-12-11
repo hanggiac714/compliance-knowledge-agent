@@ -1,0 +1,47 @@
+# Add explicitly after compose.plan2.yml only after the offline import is verified.
+services:
+  state-db:
+    image: postgres:16.6-bookworm
+    environment:
+      POSTGRES_DB: compliance
+      POSTGRES_USER: compliance
+      POSTGRES_PASSWORD_FILE: /run/secrets/compliance-pg-password
+    secrets: [compliance-pg-password]
+    volumes: [state-data:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U compliance -d compliance']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  api:
+    depends_on:
+      state-db:
+        condition: service_healthy
+    environment: &state-env
+      COMPLIANCE_RELATIONAL_BACKEND: postgres
+      COMPLIANCE_OBSERVABILITY: 'on'
+      COMPLIANCE_LLM_CONFIG_REVISION: ${COMPLIANCE_LLM_CONFIG_REVISION:-local-primary-v1}
+      COMPLIANCE_LLM_TIMEOUT_SECONDS: ${COMPLIANCE_LLM_TIMEOUT_SECONDS:-30}
+      COMPLIANCE_LLM_RETRY_BASE_SECONDS: ${COMPLIANCE_LLM_RETRY_BASE_SECONDS:-0.2}
+      COMPLIANCE_PG_HOST: state-db
+      COMPLIANCE_PG_DATABASE: compliance
+      COMPLIANCE_PG_USER: compliance
+      COMPLIANCE_PG_PASSWORD_FILE: /run/secrets/compliance-pg-password
+    secrets: [compliance-pg-password]
+  ui:
+    environment: *state-env
+    secrets: [compliance-pg-password]
+    depends_on:
+      state-db:
+        condition: service_healthy
+  worker:
+    environment: *state-env
+    secrets: [compliance-pg-password]
+    depends_on:
+      state-db:
+        condition: service_healthy
+secrets:
+  compliance-pg-password:
+    file: ./data/runtime/postgres-password.local
+volumes:
+  state-data:

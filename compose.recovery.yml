@@ -1,0 +1,6 @@
+# Optional isolated recovery drill. Always use -p compliance-advanced-recovery.
+services:
+  api:
+    ports: !override ['127.0.0.1:8028:8000']
+  ui:
+    ports: !override ['127.0.0.1:8528:8501']

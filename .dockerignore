@@ -1,0 +1,15 @@
+.git
+.models
+.env
+.env.*
+.access-tokens.local.json
+.venv
+**/__pycache__
+.pytest_cache
+data/runtime
+data/policies/archive
+data/policies/uploads
+reports
+logs
+tests
+docs

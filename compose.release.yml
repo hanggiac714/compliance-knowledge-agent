@@ -1,0 +1,15 @@
+services:
+  api:
+    image: ${RELEASE_IMAGE:?Set immutable tested release image}
+    environment:
+      COMPLIANCE_PLANNER_MODE: model
+  ui:
+    image: ${RELEASE_IMAGE}
+    environment:
+      COMPLIANCE_PLANNER_MODE: model
+  worker:
+    image: ${RELEASE_IMAGE}
+    environment:
+      COMPLIANCE_PLANNER_MODE: model
+  projection-worker:
+    image: ${RELEASE_IMAGE}

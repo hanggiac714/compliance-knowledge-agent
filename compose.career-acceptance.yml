@@ -1,0 +1,6 @@
+# Isolated empty-volume acceptance; use -p compliance-career-acceptance.
+services:
+  api:
+    ports: !override ['127.0.0.1:8038:8000']
+  ui:
+    ports: !override ['127.0.0.1:8538:8501']

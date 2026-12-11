@@ -1,0 +1,7 @@
+{
+  "origin": "developer-curated synthetic reference; NOT automatic model-extracted knowledge",
+  "documents": 32,
+  "clauses": 70,
+  "model_extraction_report": "reports/career-extraction-quality.json",
+  "reason": "QA/governance tests use reviewed knowledge; extraction quality is scored separately"
+}

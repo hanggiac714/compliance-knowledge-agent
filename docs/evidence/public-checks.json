@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-12-11T15:07:21.498974+08:00",
+  "scope": "public source export; local fixtures; no main runtime or real model calls",
+  "python": "3.12.4",
+  "pytest": {
+    "tests": "210",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "70.873"
+  },
+  "pytest_plugin_autoload_disabled": true,
+  "dataset_validation": {
+    "status": "passed",
+    "documents": 7,
+    "versions": 7,
+    "clauses": 10,
+    "eval_questions": 12
+  },
+  "qa_preview": {
+    "status": "passed",
+    "cases": 4,
+    "observed_statuses": [
+      "answered",
+      "answered",
+      "clarification",
+      "no_answer"
+    ]
+  },
+  "http_smoke": {
+    "/health": 200,
+    "/ready": 200,
+    "/openapi.json": 200,
+    "ask_http_status": 200,
+    "answer_status": "answered",
+    "evidence_count": 1
+  },
+  "publication_review": {
+    "staged_files_before_result": 329,
+    "private_value_matches": 0,
+    "credential_pattern_matches": 0,
+    "screenshots_visually_reviewed": 3
+  },
+  "not_retested": [
+    "real model and managed PostgreSQL/Neo4j deployment",
+    "historical holdout evaluation",
+    "clean virtualenv install (dependency resolver cancelled)"
+  ],
+  "notes": [
+    "Host pytest initially hit an unrelated autoloaded plugin DLL failure; rerun with plugin autoload disabled passed.",
+    "Docker daemon was unavailable; no production/local main containers were changed."
+  ]
+}

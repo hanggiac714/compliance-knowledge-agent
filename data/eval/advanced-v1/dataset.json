@@ -1,0 +1,1242 @@
+{
+  "documents": [
+    {
+      "id": "DOC-ADV-ADV-CHAIN-0",
+      "name": "进阶合成制度 ADV-CHAIN-0",
+      "uri": "data/policies/raw/advanced-v1/ADV-CHAIN-0.md",
+      "page": null,
+      "section": null,
+      "sha256": "d34f56caa6f3927ab1b9b47cb428cc45dbd56276547511e4c7a43e2194d8de59",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-CHAIN-1",
+      "name": "进阶合成制度 ADV-CHAIN-1",
+      "uri": "data/policies/raw/advanced-v1/ADV-CHAIN-1.md",
+      "page": null,
+      "section": null,
+      "sha256": "461e9d8ac4bea6a8db317b1be2e3e1219ad341d325d9c39d375c8133f4b18e9e",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-CHAIN-2",
+      "name": "进阶合成制度 ADV-CHAIN-2",
+      "uri": "data/policies/raw/advanced-v1/ADV-CHAIN-2.md",
+      "page": null,
+      "section": null,
+      "sha256": "76d16733023f7a06df594016f0cfd833f00251a5fb8b5cc0a80bf4e280f7c97f",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-CHAIN-3",
+      "name": "进阶合成制度 ADV-CHAIN-3",
+      "uri": "data/policies/raw/advanced-v1/ADV-CHAIN-3.md",
+      "page": null,
+      "section": null,
+      "sha256": "15e287e95830e151fd41f3a7ab3a33faa39db03fc4887bd74db1f40ef99764f4",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-CHAIN-4",
+      "name": "进阶合成制度 ADV-CHAIN-4",
+      "uri": "data/policies/raw/advanced-v1/ADV-CHAIN-4.md",
+      "page": null,
+      "section": null,
+      "sha256": "87d4a1da4a3b6a1bfe415594e1ca56f0c1646a2d89c76961664bf3dfbc6d6a87",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-CHAIN-5",
+      "name": "进阶合成制度 ADV-CHAIN-5",
+      "uri": "data/policies/raw/advanced-v1/ADV-CHAIN-5.md",
+      "page": null,
+      "section": null,
+      "sha256": "699b42fb605da16da07a2d07a18929ccb22381a8d4966f73fb6b8ecad592aef9",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-CHAIN-6",
+      "name": "进阶合成制度 ADV-CHAIN-6",
+      "uri": "data/policies/raw/advanced-v1/ADV-CHAIN-6.md",
+      "page": null,
+      "section": null,
+      "sha256": "292545051ccfe7a2626fde4faa20f39879ba01ee17e571b42d9fd421357ab3d3",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-BRANCH",
+      "name": "进阶合成制度 ADV-BRANCH",
+      "uri": "data/policies/raw/advanced-v1/ADV-BRANCH.md",
+      "page": null,
+      "section": null,
+      "sha256": "82e3fe1cd41709358f919f0247bd4ac4cb0f83f7cf87406fb2e5652d2c79c22d",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-CYCLE-A",
+      "name": "进阶合成制度 ADV-CYCLE-A",
+      "uri": "data/policies/raw/advanced-v1/ADV-CYCLE-A.md",
+      "page": null,
+      "section": null,
+      "sha256": "a4fee40a8488c583b8ee54f3ded31d5e69aa81b45f5f5165d6bba73df664dfc3",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-CYCLE-B",
+      "name": "进阶合成制度 ADV-CYCLE-B",
+      "uri": "data/policies/raw/advanced-v1/ADV-CYCLE-B.md",
+      "page": null,
+      "section": null,
+      "sha256": "2e899e4330922b3df1492a18dad24723d4071bfc3dc34c7ed912b6467600361f",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-SECRET",
+      "name": "进阶合成制度 ADV-SECRET",
+      "uri": "data/policies/raw/advanced-v1/ADV-SECRET.md",
+      "page": null,
+      "section": null,
+      "sha256": "ad5c766ae2128f1b28f39d01a976858efc3925234cad34cbd6a5c291f8eadb82",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-SECRET-CHILD",
+      "name": "进阶合成制度 ADV-SECRET-CHILD",
+      "uri": "data/policies/raw/advanced-v1/ADV-SECRET-CHILD.md",
+      "page": null,
+      "section": null,
+      "sha256": "dfa5333f77cf999ae23cf59d35e512499642ad645e1a3317c87a7561b391d93e",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-CONFLICT-A",
+      "name": "进阶合成制度 ADV-CONFLICT-A",
+      "uri": "data/policies/raw/advanced-v1/ADV-CONFLICT-A.md",
+      "page": null,
+      "section": null,
+      "sha256": "8f1dc80fa5f55b5f38daf607be805e58b9e4df3917c44e425c0a5109e292363e",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-CONFLICT-B",
+      "name": "进阶合成制度 ADV-CONFLICT-B",
+      "uri": "data/policies/raw/advanced-v1/ADV-CONFLICT-B.md",
+      "page": null,
+      "section": null,
+      "sha256": "50bfd3a1b6f6144dc07db9fc7a96a9e96dae21716c948cf7b21c04f8dcec38f9",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-COMPLEMENT-A",
+      "name": "进阶合成制度 ADV-COMPLEMENT-A",
+      "uri": "data/policies/raw/advanced-v1/ADV-COMPLEMENT-A.md",
+      "page": null,
+      "section": null,
+      "sha256": "a3757158bc315c890d1f8a409fdd6c079354320205681658d78b63767c1056ce",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-COMPLEMENT-B",
+      "name": "进阶合成制度 ADV-COMPLEMENT-B",
+      "uri": "data/policies/raw/advanced-v1/ADV-COMPLEMENT-B.md",
+      "page": null,
+      "section": null,
+      "sha256": "bc260e10f5daaca6ad8de8a57370712ec9bd3d9d5750e46520eb79bb6540fea8",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-AMOUNT-A",
+      "name": "进阶合成制度 ADV-AMOUNT-A",
+      "uri": "data/policies/raw/advanced-v1/ADV-AMOUNT-A.md",
+      "page": null,
+      "section": null,
+      "sha256": "8a4df187c91ee1cda4cfcec889f684e9ef635225cbaca5406cf2720443ef1655",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-AMOUNT-B",
+      "name": "进阶合成制度 ADV-AMOUNT-B",
+      "uri": "data/policies/raw/advanced-v1/ADV-AMOUNT-B.md",
+      "page": null,
+      "section": null,
+      "sha256": "a71c0e7a445021c38eab21741bd5932cf79a02502bb6d44071b32b51167088d5",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-SCOPE-A",
+      "name": "进阶合成制度 ADV-SCOPE-A",
+      "uri": "data/policies/raw/advanced-v1/ADV-SCOPE-A.md",
+      "page": null,
+      "section": null,
+      "sha256": "a430819508cf194fa28889ddbfa672f4e7a5159d938d9960f6b132acbef133a5",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-SCOPE-B",
+      "name": "进阶合成制度 ADV-SCOPE-B",
+      "uri": "data/policies/raw/advanced-v1/ADV-SCOPE-B.md",
+      "page": null,
+      "section": null,
+      "sha256": "b0a90bd223218a0ba33e8cf89a0867427b3245eb75d56d17f7b9f428b8e79cd4",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-VERSION-OLD",
+      "name": "进阶合成制度 ADV-VERSION-OLD",
+      "uri": "data/policies/raw/advanced-v1/ADV-VERSION-OLD.md",
+      "page": null,
+      "section": null,
+      "sha256": "8bdccd5f10afce94f574799219f97faed81f240ee9a9537d541968389b821037",
+      "synthetic": true
+    },
+    {
+      "id": "DOC-ADV-ADV-VERSION-NEW",
+      "name": "进阶合成制度 ADV-VERSION-NEW",
+      "uri": "data/policies/raw/advanced-v1/ADV-VERSION-NEW.md",
+      "page": null,
+      "section": null,
+      "sha256": "933b7e0d3ea7f9826623c5773fc8fe378023e7f8737c453e4306991fb1d99e6b",
+      "synthetic": true
+    }
+  ],
+  "versions": [
+    {
+      "id": "VER-ADV-ADV-CHAIN-0",
+      "policy_id": "POL-ADV-ADV-CHAIN-0",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-CHAIN-1",
+      "policy_id": "POL-ADV-ADV-CHAIN-1",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-CHAIN-2",
+      "policy_id": "POL-ADV-ADV-CHAIN-2",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-CHAIN-3",
+      "policy_id": "POL-ADV-ADV-CHAIN-3",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-CHAIN-4",
+      "policy_id": "POL-ADV-ADV-CHAIN-4",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-CHAIN-5",
+      "policy_id": "POL-ADV-ADV-CHAIN-5",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-CHAIN-6",
+      "policy_id": "POL-ADV-ADV-CHAIN-6",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-BRANCH",
+      "policy_id": "POL-ADV-ADV-BRANCH",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-CYCLE-A",
+      "policy_id": "POL-ADV-ADV-CYCLE-A",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-CYCLE-B",
+      "policy_id": "POL-ADV-ADV-CYCLE-B",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-SECRET",
+      "policy_id": "POL-ADV-ADV-SECRET",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-SECRET-CHILD",
+      "policy_id": "POL-ADV-ADV-SECRET-CHILD",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-CONFLICT-A",
+      "policy_id": "POL-ADV-ADV-CONFLICT-A",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-CONFLICT-B",
+      "policy_id": "POL-ADV-ADV-CONFLICT-B",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-COMPLEMENT-A",
+      "policy_id": "POL-ADV-ADV-COMPLEMENT-A",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-COMPLEMENT-B",
+      "policy_id": "POL-ADV-ADV-COMPLEMENT-B",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-AMOUNT-A",
+      "policy_id": "POL-ADV-ADV-AMOUNT-A",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-AMOUNT-B",
+      "policy_id": "POL-ADV-ADV-AMOUNT-B",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-SCOPE-A",
+      "policy_id": "POL-ADV-ADV-SCOPE-A",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-SCOPE-B",
+      "policy_id": "POL-ADV-ADV-SCOPE-B",
+      "effective_from": "2026-01-01",
+      "effective_until": null,
+      "status": "active"
+    },
+    {
+      "id": "VER-ADV-ADV-VERSION-OLD",
+      "policy_id": "POL-ADV-SEAL",
+      "effective_from": "2026-01-01",
+      "effective_until": "2026-07-01",
+      "status": "superseded"
+    },
+    {
+      "id": "VER-ADV-ADV-VERSION-NEW",
+      "policy_id": "POL-ADV-SEAL",
+      "effective_from": "2026-07-01",
+      "effective_until": null,
+      "status": "active"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "ADV-CHAIN-0",
+      "version_id": "VER-ADV-ADV-CHAIN-0",
+      "title": "资料归档0要求",
+      "text": "【合成制度，非真实业务】资料归档0须提交归档清单0，依次由档案负责人审批。",
+      "source_id": "DOC-ADV-ADV-CHAIN-0",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "资料归档0"
+      ],
+      "approval_roles": [
+        "档案负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "档案负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "归档清单0"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "ADV-CHAIN-1",
+      "version_id": "VER-ADV-ADV-CHAIN-1",
+      "title": "资料归档1要求",
+      "text": "【合成制度，非真实业务】资料归档1须提交归档清单1，依次由档案负责人审批。须先完成关联制度：ADV-CHAIN-0。",
+      "source_id": "DOC-ADV-ADV-CHAIN-1",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "资料归档1"
+      ],
+      "approval_roles": [
+        "档案负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "档案负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "归档清单1"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": [
+        "ADV-CHAIN-0"
+      ]
+    },
+    {
+      "id": "ADV-CHAIN-2",
+      "version_id": "VER-ADV-ADV-CHAIN-2",
+      "title": "资料归档2要求",
+      "text": "【合成制度，非真实业务】资料归档2须提交归档清单2，依次由档案负责人审批。须先完成关联制度：ADV-CHAIN-1。",
+      "source_id": "DOC-ADV-ADV-CHAIN-2",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "资料归档2"
+      ],
+      "approval_roles": [
+        "档案负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "档案负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "归档清单2"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": [
+        "ADV-CHAIN-1"
+      ]
+    },
+    {
+      "id": "ADV-CHAIN-3",
+      "version_id": "VER-ADV-ADV-CHAIN-3",
+      "title": "资料归档3要求",
+      "text": "【合成制度，非真实业务】资料归档3须提交归档清单3，依次由档案负责人审批。须先完成关联制度：ADV-CHAIN-2。",
+      "source_id": "DOC-ADV-ADV-CHAIN-3",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "资料归档3"
+      ],
+      "approval_roles": [
+        "档案负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "档案负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "归档清单3"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": [
+        "ADV-CHAIN-2"
+      ]
+    },
+    {
+      "id": "ADV-CHAIN-4",
+      "version_id": "VER-ADV-ADV-CHAIN-4",
+      "title": "资料归档4要求",
+      "text": "【合成制度，非真实业务】资料归档4须提交归档清单4，依次由档案负责人审批。须先完成关联制度：ADV-CHAIN-3。",
+      "source_id": "DOC-ADV-ADV-CHAIN-4",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "资料归档4"
+      ],
+      "approval_roles": [
+        "档案负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "档案负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "归档清单4"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": [
+        "ADV-CHAIN-3"
+      ]
+    },
+    {
+      "id": "ADV-CHAIN-5",
+      "version_id": "VER-ADV-ADV-CHAIN-5",
+      "title": "资料归档5要求",
+      "text": "【合成制度，非真实业务】资料归档5须提交归档清单5，依次由档案负责人审批。须先完成关联制度：ADV-CHAIN-4。",
+      "source_id": "DOC-ADV-ADV-CHAIN-5",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "资料归档5"
+      ],
+      "approval_roles": [
+        "档案负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "档案负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "归档清单5"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": [
+        "ADV-CHAIN-4"
+      ]
+    },
+    {
+      "id": "ADV-CHAIN-6",
+      "version_id": "VER-ADV-ADV-CHAIN-6",
+      "title": "资料归档6要求",
+      "text": "【合成制度，非真实业务】资料归档6须提交归档清单6，依次由档案负责人审批。须先完成关联制度：ADV-CHAIN-5。",
+      "source_id": "DOC-ADV-ADV-CHAIN-6",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "资料归档6"
+      ],
+      "approval_roles": [
+        "档案负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "档案负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "归档清单6"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": [
+        "ADV-CHAIN-5"
+      ]
+    },
+    {
+      "id": "ADV-BRANCH",
+      "version_id": "VER-ADV-ADV-BRANCH",
+      "title": "项目复核要求",
+      "text": "【合成制度，非真实业务】项目复核须提交复核表，依次由复核负责人审批。须先完成关联制度：ADV-CHAIN-2。",
+      "source_id": "DOC-ADV-ADV-BRANCH",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "项目复核"
+      ],
+      "approval_roles": [
+        "复核负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "复核负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "复核表"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": [
+        "ADV-CHAIN-2"
+      ]
+    },
+    {
+      "id": "ADV-CYCLE-A",
+      "version_id": "VER-ADV-ADV-CYCLE-A",
+      "title": "循环审核甲要求",
+      "text": "【合成制度，非真实业务】循环审核甲须提交甲表，依次由甲岗审批。须先完成关联制度：ADV-CYCLE-B。",
+      "source_id": "DOC-ADV-ADV-CYCLE-A",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "循环审核甲"
+      ],
+      "approval_roles": [
+        "甲岗"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "甲岗"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "甲表"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": [
+        "ADV-CYCLE-B"
+      ]
+    },
+    {
+      "id": "ADV-CYCLE-B",
+      "version_id": "VER-ADV-ADV-CYCLE-B",
+      "title": "循环审核乙要求",
+      "text": "【合成制度，非真实业务】循环审核乙须提交乙表，依次由乙岗审批。须先完成关联制度：ADV-CYCLE-A。",
+      "source_id": "DOC-ADV-ADV-CYCLE-B",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "循环审核乙"
+      ],
+      "approval_roles": [
+        "乙岗"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "乙岗"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "乙表"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": [
+        "ADV-CYCLE-A"
+      ]
+    },
+    {
+      "id": "ADV-SECRET",
+      "version_id": "VER-ADV-ADV-SECRET",
+      "title": "受限审查要求",
+      "text": "【合成制度，非真实业务】受限审查须提交受限表，依次由合规负责人审批。",
+      "source_id": "DOC-ADV-ADV-SECRET",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "受限审查"
+      ],
+      "approval_roles": [
+        "合规负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "合规负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "受限表"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "ADV-SECRET-CHILD",
+      "version_id": "VER-ADV-ADV-SECRET-CHILD",
+      "title": "公开依赖业务要求",
+      "text": "【合成制度，非真实业务】公开依赖业务须提交公开表，依次由业务负责人审批。须先完成关联制度：ADV-SECRET。",
+      "source_id": "DOC-ADV-ADV-SECRET-CHILD",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "公开依赖业务"
+      ],
+      "approval_roles": [
+        "业务负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "业务负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "公开表"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": [
+        "ADV-SECRET"
+      ]
+    },
+    {
+      "id": "ADV-CONFLICT-A",
+      "version_id": "VER-ADV-ADV-CONFLICT-A",
+      "title": "设备处置要求",
+      "text": "【合成制度，非真实业务】设备处置须提交处置申请，依次由部门负责人、财务负责人审批。",
+      "source_id": "DOC-ADV-ADV-CONFLICT-A",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "设备处置"
+      ],
+      "approval_roles": [
+        "部门负责人",
+        "财务负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "部门负责人"
+        },
+        {
+          "order": 2,
+          "role": "财务负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "处置申请"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "ADV-CONFLICT-B",
+      "version_id": "VER-ADV-ADV-CONFLICT-B",
+      "title": "设备处置要求",
+      "text": "【合成制度，非真实业务】设备处置须提交处置清单，依次由财务负责人、部门负责人审批。",
+      "source_id": "DOC-ADV-ADV-CONFLICT-B",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "设备处置"
+      ],
+      "approval_roles": [
+        "财务负责人",
+        "部门负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "财务负责人"
+        },
+        {
+          "order": 2,
+          "role": "部门负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "处置清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "ADV-COMPLEMENT-A",
+      "version_id": "VER-ADV-ADV-COMPLEMENT-A",
+      "title": "场地租用要求",
+      "text": "【合成制度，非真实业务】场地租用须提交租用申请，依次由行政负责人审批。",
+      "source_id": "DOC-ADV-ADV-COMPLEMENT-A",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "场地租用"
+      ],
+      "approval_roles": [
+        "行政负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "行政负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "租用申请"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "ADV-COMPLEMENT-B",
+      "version_id": "VER-ADV-ADV-COMPLEMENT-B",
+      "title": "场地租用要求",
+      "text": "【合成制度，非真实业务】场地租用须提交场地清单，依次由行政负责人审批。",
+      "source_id": "DOC-ADV-ADV-COMPLEMENT-B",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "场地租用"
+      ],
+      "approval_roles": [
+        "行政负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "行政负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "场地清单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "ADV-AMOUNT-A",
+      "version_id": "VER-ADV-ADV-AMOUNT-A",
+      "title": "礼品申领要求",
+      "text": "【合成制度，非真实业务】礼品申领须提交申领单，依次由行政负责人审批。适用金额条件：不超过5000 元。",
+      "source_id": "DOC-ADV-ADV-AMOUNT-A",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "礼品申领"
+      ],
+      "approval_roles": [
+        "行政负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "行政负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "lte",
+        "value": "5000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "申领单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "ADV-AMOUNT-B",
+      "version_id": "VER-ADV-ADV-AMOUNT-B",
+      "title": "礼品申领要求",
+      "text": "【合成制度，非真实业务】礼品申领须提交审批单，依次由财务负责人审批。适用金额条件：超过5000 元。",
+      "source_id": "DOC-ADV-ADV-AMOUNT-B",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "礼品申领"
+      ],
+      "approval_roles": [
+        "财务负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "财务负责人"
+        }
+      ],
+      "amount_condition": {
+        "operator": "gt",
+        "value": "5000",
+        "currency": "CNY"
+      },
+      "required_materials": [
+        "审批单"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "ADV-SCOPE-A",
+      "version_id": "VER-ADV-ADV-SCOPE-A",
+      "title": "培训报名要求",
+      "text": "【合成制度，非真实业务】培训报名须提交研发报名表，依次由研发负责人审批。仅适用于研发部。",
+      "source_id": "DOC-ADV-ADV-SCOPE-A",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "培训报名"
+      ],
+      "approval_roles": [
+        "研发负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "研发负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "研发报名表"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "研发部"
+      ],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "ADV-SCOPE-B",
+      "version_id": "VER-ADV-ADV-SCOPE-B",
+      "title": "培训报名要求",
+      "text": "【合成制度，非真实业务】培训报名须提交销售报名表，依次由销售负责人审批。仅适用于销售部。",
+      "source_id": "DOC-ADV-ADV-SCOPE-B",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "培训报名"
+      ],
+      "approval_roles": [
+        "销售负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "销售负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "销售报名表"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [
+        "销售部"
+      ],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "ADV-VERSION-OLD",
+      "version_id": "VER-ADV-ADV-VERSION-OLD",
+      "title": "印章借用要求",
+      "text": "【合成制度，非真实业务】印章借用须提交旧借用表，依次由行政负责人审批。",
+      "source_id": "DOC-ADV-ADV-VERSION-OLD",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "印章借用"
+      ],
+      "approval_roles": [
+        "行政负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "行政负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "旧借用表"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    },
+    {
+      "id": "ADV-VERSION-NEW",
+      "version_id": "VER-ADV-ADV-VERSION-NEW",
+      "title": "印章借用要求",
+      "text": "【合成制度，非真实业务】印章借用须提交新借用表，依次由行政负责人、法务负责人审批。",
+      "source_id": "DOC-ADV-ADV-VERSION-NEW",
+      "location": {
+        "line_start": 1,
+        "line_end": 1
+      },
+      "applies_to": [
+        "印章借用"
+      ],
+      "approval_roles": [
+        "行政负责人",
+        "法务负责人"
+      ],
+      "approval_steps": [
+        {
+          "order": 1,
+          "role": "行政负责人"
+        },
+        {
+          "order": 2,
+          "role": "法务负责人"
+        }
+      ],
+      "amount_condition": null,
+      "required_materials": [
+        "新借用表"
+      ],
+      "preconditions": [],
+      "risks": [],
+      "exceptions": [],
+      "allowed_roles": [
+        "employee",
+        "compliance"
+      ],
+      "applicable_departments": [],
+      "applicable_business_roles": [],
+      "exception_rules": [],
+      "dependencies": []
+    }
+  ]
+}
