@@ -39,7 +39,8 @@
     "staged_files_before_result": 329,
     "private_value_matches": 0,
     "credential_pattern_matches": 0,
-    "screenshots_visually_reviewed": 3
+    "screenshots_visually_reviewed": 3,
+    "committed_files": 330
   },
   "not_retested": [
     "real model and managed PostgreSQL/Neo4j deployment",
@@ -49,5 +50,16 @@
   "notes": [
     "Host pytest initially hit an unrelated autoloaded plugin DLL failure; rerun with plugin autoload disabled passed.",
     "Docker daemon was unavailable; no production/local main containers were changed."
-  ]
+  ],
+  "clean_git_clone": {
+    "dataset_validation": "passed",
+    "pytest": {
+      "tests": "210",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "42.144"
+    },
+    "fixture_bytes_preserved": true
+  }
 }
