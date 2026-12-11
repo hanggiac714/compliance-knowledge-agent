@@ -92,14 +92,8 @@ python scripts/qa_demo.py
 | [model_client.py](src/compliance_agent/model_client.py) / [observability.py](src/compliance_agent/observability.py) | 模型调用治理及关联追踪 |
 | [tests/](tests/) | 问答、权限、发布、任务和恢复测试 |
 
-## 技术栈与验证边界
+## 技术栈
 
-Python · FastAPI · Streamlit · LangGraph · Pydantic · Neo4j / Cypher · PostgreSQL / psycopg · SQLite（轻量体验及迁移来源）· Docker Compose · pytest。BGE / ONNX 语义匹配为可选组件。
+Python · FastAPI · Streamlit · LangGraph · Pydantic · Neo4j / Cypher · PostgreSQL / psycopg · SQLite · Docker Compose · pytest。BGE / ONNX 提供可选语义匹配。
 
-历史受管版本在 80 条已知开发任务中通过 78 条，保留 2 项澄清/拒答差异；该结果不是生产准确率或新盲测。本仓库另行记录公开副本的实际测试结果，见[验证说明](docs/validation.md)。
-
-- 抽取引用存在不等于语义正确；冲突候选不等于法律裁决。
-- 两个数据库之间没有跨库 ACID；问答会校验正式快照与投影一致性。
-- 未提供企业 SSO、生产 SLA 或独立业务标注；扫描页 OCR 与复杂版式不在已验证能力内。
-- 模型凭证、数据库、上传文件、运行日志及私有学习笔记不随仓库发布。
-- 本仓库未授予开源使用许可证，第三方组件按各自许可证使用；公开源码用于项目展示与阅读。
+测试结果及运行环境见[验证说明](docs/validation.md)。
